@@ -620,6 +620,68 @@
           "fact": "Mockumentary sitcom set in the parks department of Pawnee, Indiana."
         }
       ]
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "puzzleNumber": 12,
+      "id": "2026-11-30-themed-history",
+      "theme": "Themed History",
+      "events": [
+        {
+          "id": "TH-WH-001",
+          "label": "Seneca Falls Convention",
+          "year": 1848,
+          "fact": "Early women's rights convention held in Seneca Falls, New York."
+        },
+        {
+          "id": "TH-BH-001",
+          "label": "Fifteenth Amendment Ratified",
+          "year": 1870,
+          "fact": "Prohibited denying voting rights based on race, color, or previous servitude."
+        },
+        {
+          "id": "TH-SW-006",
+          "label": "RMS Lusitania Torpedoed",
+          "year": 1915,
+          "fact": "British ocean liner sunk by a German U-boat off Ireland."
+        },
+        {
+          "id": "TH-WH-003",
+          "label": "Nineteenth Amendment Ratified",
+          "year": 1920,
+          "fact": "Guaranteed American women the constitutional right to vote."
+        },
+        {
+          "id": "TH-WH-004",
+          "label": "Amelia Earhart Solo Atlantic Flight",
+          "year": 1932,
+          "fact": "First woman to fly solo nonstop across the Atlantic Ocean."
+        },
+        {
+          "id": "TH-BH-005",
+          "label": "Montgomery Bus Boycott",
+          "year": 1955,
+          "fact": "Mass protest sparked by Rosa Parks's arrest for refusing to give up her seat."
+        },
+        {
+          "id": "TH-WH-007",
+          "label": "Sally Ride Flies to Space",
+          "year": 1983,
+          "fact": "Became the first American woman in space aboard Space Shuttle Challenger."
+        },
+        {
+          "id": "TH-SW-009",
+          "label": "Titanic Wreckage Discovered",
+          "year": 1985,
+          "fact": "Joint expedition led by Robert Ballard and Jean-Louis Michel located the wreck."
+        },
+        {
+          "id": "TH-WH-008",
+          "label": "Toni Morrison Nobel Prize in Literature",
+          "year": 1993,
+          "fact": "Became the first African American woman awarded the Nobel Prize in Literature."
+        }
+      ]
     }
   }
 }
