@@ -1,62 +1,62 @@
 {
-  "date": "2026-11-30",
-  "puzzleNumber": 12,
-  "id": "2026-11-30-themed-history",
-  "theme": "Themed History",
+  "date": "2026-12-01",
+  "puzzleNumber": 13,
+  "id": "2026-12-01-toys-&-videogames",
+  "theme": "Toys & Videogames",
   "events": [
     {
-      "id": "TH-WH-001",
-      "label": "Seneca Falls Convention",
-      "year": 1848,
-      "fact": "Early women's rights convention held in Seneca Falls, New York."
+      "id": "TVG-TR-001",
+      "label": "Teddy Bear Popularized",
+      "year": 1902,
+      "fact": "Named after President Theodore Roosevelt following a hunting trip story."
     },
     {
-      "id": "TH-BH-001",
-      "label": "Fifteenth Amendment Ratified",
-      "year": 1870,
-      "fact": "Prohibited denying voting rights based on race, color, or previous servitude."
+      "id": "TVG-TR-002",
+      "label": "Lincoln Logs Introduced",
+      "year": 1916,
+      "fact": "Interlocking wooden toy logs designed by John Lloyd Wright."
     },
     {
-      "id": "TH-SW-006",
-      "label": "RMS Lusitania Torpedoed",
-      "year": 1915,
-      "fact": "British ocean liner sunk by a German U-boat off Ireland."
+      "id": "TVG-TR-003",
+      "label": "Slinky Invented",
+      "year": 1943,
+      "fact": "Helical metal spring toy invented by Richard James."
     },
     {
-      "id": "TH-WH-003",
-      "label": "Nineteenth Amendment Ratified",
-      "year": 1920,
-      "fact": "Guaranteed American women the constitutional right to vote."
+      "id": "TVG-TR-005",
+      "label": "Barbie Doll Debuts",
+      "year": 1959,
+      "fact": "Mattel introduced Barbie at the American International Toy Fair in New York."
     },
     {
-      "id": "TH-WH-004",
-      "label": "Amelia Earhart Solo Atlantic Flight",
-      "year": 1932,
-      "fact": "First woman to fly solo nonstop across the Atlantic Ocean."
+      "id": "TVG-CN-001",
+      "label": "Magnavox Odyssey Released",
+      "year": 1972,
+      "fact": "First commercial home video game console."
     },
     {
-      "id": "TH-BH-005",
-      "label": "Montgomery Bus Boycott",
-      "year": 1955,
-      "fact": "Mass protest sparked by Rosa Parks's arrest for refusing to give up her seat."
+      "id": "TVG-CN-002",
+      "label": "Atari 2600 Released",
+      "year": 1977,
+      "fact": "Popularized interchangeable ROM cartridge home gaming."
     },
     {
-      "id": "TH-WH-007",
-      "label": "Sally Ride Flies to Space",
-      "year": 1983,
-      "fact": "Became the first American woman in space aboard Space Shuttle Challenger."
-    },
-    {
-      "id": "TH-SW-009",
-      "label": "Titanic Wreckage Discovered",
+      "id": "TVG-FG-004",
+      "label": "Super Mario Bros. Released",
       "year": 1985,
-      "fact": "Joint expedition led by Robert Ballard and Jean-Louis Michel located the wreck."
+      "fact": "Side-scrolling platformer that defined NES gaming."
     },
     {
-      "id": "TH-WH-008",
-      "label": "Toni Morrison Nobel Prize in Literature",
-      "year": 1993,
-      "fact": "Became the first African American woman awarded the Nobel Prize in Literature."
+      "id": "TVG-FG-007",
+      "label": "World of Warcraft Launches",
+      "year": 2004,
+      "fact": "Massively multiplayer online RPG with millions of subscribers."
+    },
+    {
+      "id": "TVG-CN-007",
+      "label": "Xbox 360 Launches",
+      "year": 2005,
+      "fact": "Microsoft's seventh-generation console with Xbox Live online play."
     }
   ]
 }

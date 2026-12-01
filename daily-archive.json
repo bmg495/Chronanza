@@ -682,6 +682,68 @@
           "fact": "Became the first African American woman awarded the Nobel Prize in Literature."
         }
       ]
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "puzzleNumber": 13,
+      "id": "2026-12-01-toys-&-videogames",
+      "theme": "Toys & Videogames",
+      "events": [
+        {
+          "id": "TVG-TR-001",
+          "label": "Teddy Bear Popularized",
+          "year": 1902,
+          "fact": "Named after President Theodore Roosevelt following a hunting trip story."
+        },
+        {
+          "id": "TVG-TR-002",
+          "label": "Lincoln Logs Introduced",
+          "year": 1916,
+          "fact": "Interlocking wooden toy logs designed by John Lloyd Wright."
+        },
+        {
+          "id": "TVG-TR-003",
+          "label": "Slinky Invented",
+          "year": 1943,
+          "fact": "Helical metal spring toy invented by Richard James."
+        },
+        {
+          "id": "TVG-TR-005",
+          "label": "Barbie Doll Debuts",
+          "year": 1959,
+          "fact": "Mattel introduced Barbie at the American International Toy Fair in New York."
+        },
+        {
+          "id": "TVG-CN-001",
+          "label": "Magnavox Odyssey Released",
+          "year": 1972,
+          "fact": "First commercial home video game console."
+        },
+        {
+          "id": "TVG-CN-002",
+          "label": "Atari 2600 Released",
+          "year": 1977,
+          "fact": "Popularized interchangeable ROM cartridge home gaming."
+        },
+        {
+          "id": "TVG-FG-004",
+          "label": "Super Mario Bros. Released",
+          "year": 1985,
+          "fact": "Side-scrolling platformer that defined NES gaming."
+        },
+        {
+          "id": "TVG-FG-007",
+          "label": "World of Warcraft Launches",
+          "year": 2004,
+          "fact": "Massively multiplayer online RPG with millions of subscribers."
+        },
+        {
+          "id": "TVG-CN-007",
+          "label": "Xbox 360 Launches",
+          "year": 2005,
+          "fact": "Microsoft's seventh-generation console with Xbox Live online play."
+        }
+      ]
     }
   }
 }
