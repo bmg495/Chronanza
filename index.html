@@ -2292,35 +2292,65 @@
             openModal('modal-stats');
         }
 
-        function shareTodayResults() {
-            const scoreText = gameState.status === 'won'
-                ? `${gameState.attempts.length}/${MAX_ATTEMPTS}`
-                : `X/${MAX_ATTEMPTS}`;
+        async function shareTodayResults() {
+           const scoreText = gameState.status === 'won'
+             ? `${gameState.attempts.length}/${MAX_ATTEMPTS}`
+             : `X/${MAX_ATTEMPTS}`;
+           const canonical = [...dailyInfo.puzzle.events].sort((a, b) => a.year - b.year);
+           const firstYear = canonical[0].displayYear || canonical[0].year;
+           const lastYear = canonical[canonical.length - 1].displayYear || canonical[canonical.length - 1].year;
+         const grid = (gameState.attempts || [])
+           .map((attempt) =>
+             (Array.isArray(attempt) ? attempt : [])
+               .map((cell) => {
+                 if (typeof cell === 'string') return cell;
+                 if (cell && typeof cell === 'object') {
+                   if (cell.exact || cell.locked) return '🟩';
+                   if (cell.rowMatch || cell.yellow) return '🟨';
+                   return '🟥';
+                 }
+                 return cell ? '🟩' : '🟥';
+               })
+               .join('')
+           )
+           .join('\n');
+          const shareText = `⏳ Chronanza #${dailyInfo.puzzleNumber} • ${scoreText}\n${dailyInfo.puzzle.theme} (${firstYear} ➔ ${lastYear})\n${grid}\nhttps://chronanza.com/`;
 
-            const canonical = [...dailyInfo.puzzle.events].sort((a, b) => a.year - b.year);
-            const firstYear = canonical[0].displayYear || canonical[0].year;
-            const lastYear = canonical[canonical.length - 1].displayYear || canonical[canonical.length - 1].year;
+           if (navigator.share) {
+             try {
+               await navigator.share({
+                 title: 'Chronanza',
+                 text: shareText
+               });
+               return;
+             } catch (err) {
+               if (err && err.name === 'AbortError') return;
+             }
+           }
 
-            const lastAttempt = gameState.attempts[gameState.attempts.length - 1] || [];
-            const grid = formatAttemptAs3x3(lastAttempt).join('\n');
-            const shareText = `⏳ Chronanza #${dailyInfo.puzzleNumber} • ${scoreText}\n${dailyInfo.puzzle.theme} (${firstYear} ➔ ${lastYear})\n${grid}`;
+           try {
+             if (navigator.clipboard && window.isSecureContext) {
+               await navigator.clipboard.writeText(shareText);
+               showToast('Copied timeline score to clipboard!');
+               return;
+             }
+           } catch (_) {}
 
-            const ta = document.createElement('textarea');
-            ta.value = shareText;
-            ta.style.position = 'fixed';
-            ta.style.opacity = '0';
-            document.body.appendChild(ta);
-            ta.select();
-
-            try {
-                document.execCommand('copy');
-                showToast('Copied timeline score to clipboard!');
-            } catch (_) {
-                showToast('Could not copy results');
-            } finally {
-                document.body.removeChild(ta);
-            }
-        }
+           const ta = document.createElement('textarea');
+           ta.value = shareText;
+           ta.style.position = 'fixed';
+           ta.style.opacity = '0';
+           document.body.appendChild(ta);
+           ta.select();
+           try {
+             document.execCommand('copy');
+             showToast('Copied timeline score to clipboard!');
+           } catch (_) {
+             showToast('Could not share results');
+           } finally {
+             document.body.removeChild(ta);
+           }
+         }
 
         function startMidnightCountdown() {
             const timerEl = document.getElementById('countdown-timer');
