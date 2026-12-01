@@ -72,19 +72,18 @@
         background-color: #FEF3C7;
         border-color: #D97706;
       }
-      /* Exact chronological slot match (locked in) */
-      .tile.tile-correct {
-        background-color: #1E6F50; /* Forest emerald */
-        color: #F7F4ED;
-        border-color: #23201E;
+       
+        .tile.tile-correct {
+        background-color: var(--accent-emerald);
+        color: #FFFFFF;
+        border-color: var(--ink-espresso);
       }
 
-      /* Right row on the 3x3 grid, wrong spot in that row */
       .tile.tile-row-match {
-        background-color: #F6E2A6; /* Warm archival gold tint */
+        background-color: #F6E2A6;
         color: #23201E;
-        border-color: #C8921E;
-        box-shadow: 0 3px 0 #23201E;
+        border-color: var(--accent-gold-dark);
+        box-shadow: var(--shadow-tactile);
       }
 
         html.dark {
@@ -1397,30 +1396,23 @@
 
       function evaluateBoard(currentBoard, sortedTimeline) {
         return currentBoard.map((eventItem, currentIndex) => {
-          const targetIndex = sortedTimeline.findIndex(
-            (item) => item.id === eventItem.id || item.text === eventItem.text
-          );
+          const targetIndex = sortedTimeline.findIndex((item) => item.id === eventItem.id);
 
-          // 1. Exact position match
           if (currentIndex === targetIndex) {
-            return {
-              ...eventItem,
-              status: "correct",
-              locked: true,
-            };
+            return { ...eventItem, status: 'correct', locked: true };
           }
 
-          // 2. Same horizontal row (0-2, 3-5, or 6-8), wrong exact spot
           const currentRow = Math.floor(currentIndex / 3);
           const targetRow = Math.floor(targetIndex / 3);
 
           if (currentRow === targetRow) {
-            return {
-              ...eventItem,
-              status: "row-match",
-              locked: false,
-            };
+            return { ...eventItem, status: 'row-match', locked: false };
           }
+
+          return { ...eventItem, status: 'wrong', locked: false };
+        });
+      }
+
 
     // 3. Different row
     return {
@@ -1669,7 +1661,8 @@
             gameState.tiles[idxB] = tileA;
             selectedTileIndex = null;
             poppedTileIds = new Set([tileA.id, tileB.id]);
-
+            gameState.rowMatchIndices = [];
+           
             savePuzzleState();
             renderTiles();
             updateControlsUI();
@@ -1715,10 +1708,11 @@
             const changed = nextTiles.some((t, idx) => t.id !== gameState.tiles[idx].id);
             selectedTileIndex = null;
 
-            if (changed) {
-                gameState.tiles = nextTiles;
-                poppedTileIds = new Set([movingTile.id]);
-                savePuzzleState();
+               if (changed) {
+              gameState.tiles = nextTiles;
+              gameState.rowMatchIndices = [];
+              poppedTileIds = new Set([movingTile.id]);
+              savePuzzleState();
             }
 
             renderTiles();
