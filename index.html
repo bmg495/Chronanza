@@ -72,6 +72,20 @@
         background-color: #FEF3C7;
         border-color: #D97706;
       }
+      /* Exact chronological slot match (locked in) */
+      .tile.tile-correct {
+        background-color: #1E6F50; /* Forest emerald */
+        color: #F7F4ED;
+        border-color: #23201E;
+      }
+
+      /* Right row on the 3x3 grid, wrong spot in that row */
+      .tile.tile-row-match {
+        background-color: #F6E2A6; /* Warm archival gold tint */
+        color: #23201E;
+        border-color: #C8921E;
+        box-shadow: 0 3px 0 #23201E;
+      }
 
         html.dark {
             --bg-page: #191715;
@@ -1381,6 +1395,42 @@
         return Boolean(key && knownWrongSlots.get(key)?.has(slotIndex));
       }
 
+      function evaluateBoard(currentBoard, sortedTimeline) {
+        return currentBoard.map((eventItem, currentIndex) => {
+          const targetIndex = sortedTimeline.findIndex(
+            (item) => item.id === eventItem.id || item.text === eventItem.text
+          );
+
+          // 1. Exact position match
+          if (currentIndex === targetIndex) {
+            return {
+              ...eventItem,
+              status: "correct",
+              locked: true,
+            };
+          }
+
+          // 2. Same horizontal row (0-2, 3-5, or 6-8), wrong exact spot
+          const currentRow = Math.floor(currentIndex / 3);
+          const targetRow = Math.floor(targetIndex / 3);
+
+          if (currentRow === targetRow) {
+            return {
+              ...eventItem,
+              status: "row-match",
+              locked: false,
+            };
+          }
+
+    // 3. Different row
+    return {
+      ...eventItem,
+      status: "wrong",
+      locked: false,
+    };
+  });
+}
+       
         // DOM References
         const tileGridEl = document.getElementById('tile-grid');
         const TimelineStripEl = document.getElementById('Timeline-strip');
@@ -1841,7 +1891,14 @@
                 gameState.lockedIds = canonical.map(e => e.id);
                 recordCompletedGame(false, MAX_ATTEMPTS);
             }
+           
+      const evaluatedBoard = evaluateBoard(gameState.tiles, canonical);
+      const rowMatchIndices = evaluatedBoard
+        .map((item, idx) => (item.status === "row-match" ? idx : -1))
+        .filter((idx) => idx !== -1);
 
+           gameState.rowMatchIndices = rowMatchIndices;
+           
             savePuzzleState();
             renderAll(wrongIndices);
 
@@ -1892,6 +1949,7 @@
                 const isLocked = gameState.lockedIds.includes(tile.id);
                 const isSelected = selectedTileIndex === idx;
                 const isWrong = wrongIndices.includes(idx);
+               const isRowMatch = Array.isArray(gameState.rowMatchIndices) && gameState.rowMatchIndices.includes(idx);
                 const isPopped = poppedTileIds.has(tile.id);
                const isKnownWrong = isTileInKnownWrongSlot(tile, idx);
 
@@ -1899,6 +1957,8 @@
                 el.className = 'tile';
                 el.setAttribute('role', 'listitem');
                 el.dataset.index = idx;
+
+               if (isRowMatch && !isLocked) el.classList.add('tile-row-match');
 
                 if (isLocked) el.classList.add('is-locked');
                 if (isSelected) el.classList.add('is-selected');
