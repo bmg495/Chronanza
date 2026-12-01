@@ -821,7 +821,7 @@
         /* How-To Example Tiles */
         .example-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 10px;
             margin: 14px 0 18px;
         }
@@ -845,6 +845,12 @@
             border-color: var(--accent-terracotta);
             color: var(--accent-terracotta);
         }
+
+       .example-tile.row-match {
+           background-color: rgba(229, 184, 75, 0.22);
+           border-color: var(--accent-gold-dark);
+           color: var(--ink-espresso);
+         }
 
         .how-list {
             list-style: none;
@@ -1232,6 +1238,10 @@
                     <div style="font-weight:800; letter-spacing:0.02em; margin-bottom:4px;">THE BEATLES' RELEASED ABBEY ROAD</div>
                     <div style="display:inline-block; padding:2px 8px; border-radius:999px; background:var(--accent-emerald-deep); font-family:'JetBrains Mono', monospace; font-weight:700; font-size:11px;">1969 • LOCKED</div>
                 </div>
+              <div class="example-tile row-match">
+                    <div style="font-weight:800; letter-spacing:0.02em; margin-bottom:4px;">AMAZING FANTASY 15 RELEASED</div>
+                    <div style="font-family:'JetBrains Mono', monospace; font-weight:700; font-size:11px;">RIGHT ROW • WRONG SPOT</div>
+            </div>
                 <div class="example-tile wrong">
                     <div style="font-weight:800; letter-spacing:0.02em; margin-bottom:4px;">SUPER MARIO BROS. RELEASED</div>
                     <div style="font-family:'JetBrains Mono', monospace; font-weight:700; font-size:11px;">MISPLACED • SHIFT IT</div>
