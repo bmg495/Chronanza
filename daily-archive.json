@@ -744,6 +744,68 @@
           "fact": "Microsoft's seventh-generation console with Xbox Live online play."
         }
       ]
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "puzzleNumber": 14,
+      "id": "2026-12-02-world-history",
+      "theme": "World History",
+      "events": [
+        {
+          "id": "WH-FB-002",
+          "label": "Battle of Hastings",
+          "year": 1066,
+          "fact": "William the Conqueror's Norman forces defeated King Harold Godwinson."
+        },
+        {
+          "id": "WH-CI-001",
+          "label": "United States Declaration of Independence",
+          "year": 1776,
+          "fact": "Thirteen American colonies declared independence from Great Britain on July 4, 1776."
+        },
+        {
+          "id": "WH-UW-002",
+          "label": "War of 1812 Begins",
+          "year": 1812,
+          "fact": "Conflict fought between the United States and Great Britain over trade restrictions and impressment."
+        },
+        {
+          "id": "WH-UW-005",
+          "label": "Spanish-American War Begins",
+          "year": 1898,
+          "fact": "Short conflict shifting U.S. influence into the Caribbean and Pacific."
+        },
+        {
+          "id": "WH-UW-006",
+          "label": "U.S. Enters World War I",
+          "year": 1917,
+          "fact": "Congress declared war on Germany in April 1917 during the First World War."
+        },
+        {
+          "id": "WH-FB-008",
+          "label": "Battle of Stalingrad",
+          "year": 1942,
+          "fact": "Pivotal Eastern Front clash halting German advance into the Soviet Union."
+        },
+        {
+          "id": "WH-CWE-002",
+          "label": "NATO Founded",
+          "year": 1949,
+          "fact": "North Atlantic Treaty Organization established collective defense among Western nations."
+        },
+        {
+          "id": "WH-CWE-008",
+          "label": "Soviet-Afghan War Begins",
+          "year": 1979,
+          "fact": "Soviet forces intervened in Afghanistan, leading to a decade-long conflict."
+        },
+        {
+          "id": "WH-UW-009",
+          "label": "Gulf War Begins",
+          "year": 1990,
+          "fact": "Coalition forces responded to Iraq's invasion of Kuwait in August 1990."
+        }
+      ]
     }
   }
 }
