@@ -806,6 +806,68 @@
           "fact": "Coalition forces responded to Iraq's invasion of Kuwait in August 1990."
         }
       ]
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "puzzleNumber": 15,
+      "id": "2026-12-03-art-&-architecture",
+      "theme": "Art & Architecture",
+      "events": [
+        {
+          "id": "AA-WW-003",
+          "label": "Statue of Zeus at Olympia",
+          "year": -435,
+          "fact": "Chryselephantine sculpture created by Phidias for the Temple of Zeus."
+        },
+        {
+          "id": "AA-WW-005",
+          "label": "Colossus of Rhodes Completed",
+          "year": -280,
+          "fact": "Giant bronze statue of the sun god Helios overlooking the harbor of Rhodes."
+        },
+        {
+          "id": "AA-FP-005",
+          "label": "Rembrandt The Night Watch",
+          "year": 1642,
+          "fact": "Large Dutch Golden Age group portrait noted for dramatic light and shadow."
+        },
+        {
+          "id": "AA-WW-007",
+          "label": "Great Wall of China Ming Completion",
+          "year": 1644,
+          "fact": "Major fortification expansions along China's northern border concluded under the Ming."
+        },
+        {
+          "id": "AA-FP-007",
+          "label": "Monet Impression, Sunrise",
+          "year": 1872,
+          "fact": "Harbour scene that gave the Impressionist movement its name."
+        },
+        {
+          "id": "AA-FP-008",
+          "label": "Vincent van Gogh The Starry Night",
+          "year": 1889,
+          "fact": "Post-Impressionist painting created in southern France."
+        },
+        {
+          "id": "AA-SK-003",
+          "label": "Woolworth Building Completed",
+          "year": 1913,
+          "fact": "Neo-Gothic tower in Lower Manhattan once dubbed the \"Cathedral of Commerce\"."
+        },
+        {
+          "id": "AA-SK-004",
+          "label": "Chrysler Building Completed",
+          "year": 1930,
+          "fact": "Art Deco tower in Midtown Manhattan famous for its sunburst spire."
+        },
+        {
+          "id": "AA-SK-007",
+          "label": "Petronas Towers Completed",
+          "year": 1998,
+          "fact": "Twin skyscrapers in Kuala Lumpur linked by a two-story skybridge."
+        }
+      ]
     }
   }
 }
