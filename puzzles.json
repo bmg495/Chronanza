@@ -289,8 +289,10 @@
       "label": "Hudson's Bay Company Founded",
       "year": 1670,
       "fact": "Chartered fur-trading enterprise and one of North America's oldest companies.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-MC-002",
@@ -309,8 +311,10 @@
       "label": "General Electric Formed",
       "year": 1892,
       "fact": "Created through the merger of Edison General Electric and Thomson-Houston.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-MC-004",
@@ -319,8 +323,10 @@
       "label": "Ford Motor Company Founded",
       "year": 1903,
       "fact": "Henry Ford founded the automaker that scaled moving assembly lines.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-MC-005",
@@ -1783,8 +1789,10 @@
       "label": "Peugeot Founded as Automaker",
       "year": 1896,
       "fact": "Armand Peugeot established his own automobile company in France.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-CB-002",
@@ -1839,8 +1847,10 @@
       "label": "Volkswagen Founded",
       "year": 1937,
       "fact": "Established to produce an affordable \"people's car\" in Germany.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-CB-007",
@@ -1849,8 +1859,10 @@
       "label": "Ferrari Founded",
       "year": 1947,
       "fact": "Enzo Ferrari built the first car bearing the Ferrari marque in Maranello.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-CB-008",
@@ -2649,8 +2661,10 @@
       "label": "South Sea Bubble Bursts",
       "year": 1720,
       "fact": "Speculative British stock boom collapsed, causing widespread financial loss.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-FC-002",
@@ -2691,8 +2705,10 @@
       "label": "Black Monday",
       "year": 1987,
       "fact": "Global stock markets plunged on October 19, 1987.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-FC-006",
@@ -2711,8 +2727,10 @@
       "label": "Dot-Com Bubble Peak & Crash",
       "year": 2000,
       "fact": "Tech-heavy Nasdaq market peaked in March 2000 before a sharp downturn.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-04",
+      "usageHistory": [
+        "2026-12-04"
+      ]
     },
     {
       "id": "BB-FC-008",
