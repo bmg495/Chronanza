@@ -930,6 +930,68 @@
           "fact": "Tech-heavy Nasdaq market peaked in March 2000 before a sharp downturn."
         }
       ]
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "puzzleNumber": 17,
+      "id": "2026-12-05-crime-&-law",
+      "theme": "Crime & Law",
+      "events": [
+        {
+          "id": "CL-AS-003",
+          "label": "James A. Garfield Assassinated",
+          "year": 1881,
+          "fact": "Shot in Washington, D.C., and died weeks later from infection."
+        },
+        {
+          "id": "CL-AS-005",
+          "label": "Archduke Franz Ferdinand Assassinated",
+          "year": 1914,
+          "fact": "Assassination in Sarajevo helped trigger the outbreak of World War I."
+        },
+        {
+          "id": "CL-CC-005",
+          "label": "Nuremberg Trials Begin",
+          "year": 1945,
+          "fact": "Military tribunals prosecuting major Nazi leaders after World War II."
+        },
+        {
+          "id": "CL-CC-007",
+          "label": "Miranda v. Arizona",
+          "year": 1966,
+          "fact": "Established standard warnings advising suspects of constitutional rights in custody."
+        },
+        {
+          "id": "CL-AS-009",
+          "label": "Robert F. Kennedy Assassinated",
+          "year": 1968,
+          "fact": "Shot in Los Angeles following his California primary victory speech."
+        },
+        {
+          "id": "CL-FH-004",
+          "label": "Lufthansa Heist at JFK",
+          "year": 1978,
+          "fact": "Theft of roughly $5 million in cash and jewelry at New York's Kennedy Airport."
+        },
+        {
+          "id": "CL-FH-006",
+          "label": "Antwerp Diamond Heist",
+          "year": 2003,
+          "fact": "Thieves bypassed high-security vaults at the Antwerp Diamond Centre."
+        },
+        {
+          "id": "CL-FH-007",
+          "label": "Northern Bank Robbery",
+          "year": 2004,
+          "fact": "Major cash theft in Belfast, Northern Ireland, totaling £26.5 million."
+        },
+        {
+          "id": "CL-FH-008",
+          "label": "Graff Diamonds Robbery",
+          "year": 2009,
+          "fact": "Armed thieves took millions in jewelry from a London boutique."
+        }
+      ]
     }
   }
 }

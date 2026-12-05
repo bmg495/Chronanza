@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-04",
-  "puzzleNumber": 16,
-  "id": "2026-12-04-buisness-&-brands",
-  "theme": "Buisness & Brands",
+  "date": "2026-12-05",
+  "puzzleNumber": 17,
+  "id": "2026-12-05-crime-&-law",
+  "theme": "Crime & Law",
   "events": [
     {
-      "id": "BB-MC-001",
-      "label": "Hudson's Bay Company Founded",
-      "year": 1670,
-      "fact": "Chartered fur-trading enterprise and one of North America's oldest companies."
+      "id": "CL-AS-003",
+      "label": "James A. Garfield Assassinated",
+      "year": 1881,
+      "fact": "Shot in Washington, D.C., and died weeks later from infection."
     },
     {
-      "id": "BB-FC-001",
-      "label": "South Sea Bubble Bursts",
-      "year": 1720,
-      "fact": "Speculative British stock boom collapsed, causing widespread financial loss."
+      "id": "CL-AS-005",
+      "label": "Archduke Franz Ferdinand Assassinated",
+      "year": 1914,
+      "fact": "Assassination in Sarajevo helped trigger the outbreak of World War I."
     },
     {
-      "id": "BB-MC-003",
-      "label": "General Electric Formed",
-      "year": 1892,
-      "fact": "Created through the merger of Edison General Electric and Thomson-Houston."
+      "id": "CL-CC-005",
+      "label": "Nuremberg Trials Begin",
+      "year": 1945,
+      "fact": "Military tribunals prosecuting major Nazi leaders after World War II."
     },
     {
-      "id": "BB-CB-001",
-      "label": "Peugeot Founded as Automaker",
-      "year": 1896,
-      "fact": "Armand Peugeot established his own automobile company in France."
+      "id": "CL-CC-007",
+      "label": "Miranda v. Arizona",
+      "year": 1966,
+      "fact": "Established standard warnings advising suspects of constitutional rights in custody."
     },
     {
-      "id": "BB-MC-004",
-      "label": "Ford Motor Company Founded",
-      "year": 1903,
-      "fact": "Henry Ford founded the automaker that scaled moving assembly lines."
+      "id": "CL-AS-009",
+      "label": "Robert F. Kennedy Assassinated",
+      "year": 1968,
+      "fact": "Shot in Los Angeles following his California primary victory speech."
     },
     {
-      "id": "BB-CB-006",
-      "label": "Volkswagen Founded",
-      "year": 1937,
-      "fact": "Established to produce an affordable \"people's car\" in Germany."
+      "id": "CL-FH-004",
+      "label": "Lufthansa Heist at JFK",
+      "year": 1978,
+      "fact": "Theft of roughly $5 million in cash and jewelry at New York's Kennedy Airport."
     },
     {
-      "id": "BB-CB-007",
-      "label": "Ferrari Founded",
-      "year": 1947,
-      "fact": "Enzo Ferrari built the first car bearing the Ferrari marque in Maranello."
+      "id": "CL-FH-006",
+      "label": "Antwerp Diamond Heist",
+      "year": 2003,
+      "fact": "Thieves bypassed high-security vaults at the Antwerp Diamond Centre."
     },
     {
-      "id": "BB-FC-005",
-      "label": "Black Monday",
-      "year": 1987,
-      "fact": "Global stock markets plunged on October 19, 1987."
+      "id": "CL-FH-007",
+      "label": "Northern Bank Robbery",
+      "year": 2004,
+      "fact": "Major cash theft in Belfast, Northern Ireland, totaling £26.5 million."
     },
     {
-      "id": "BB-FC-007",
-      "label": "Dot-Com Bubble Peak & Crash",
-      "year": 2000,
-      "fact": "Tech-heavy Nasdaq market peaked in March 2000 before a sharp downturn."
+      "id": "CL-FH-008",
+      "label": "Graff Diamonds Robbery",
+      "year": 2009,
+      "fact": "Armed thieves took millions in jewelry from a London boutique."
     }
   ]
 }
