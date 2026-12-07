@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-06",
-  "puzzleNumber": 18,
-  "id": "2026-12-06-food",
-  "theme": "Food",
+  "date": "2026-12-07",
+  "puzzleNumber": 19,
+  "id": "2026-12-07-nature-&-animals",
+  "theme": "Nature & Animals",
   "events": [
     {
-      "id": "FD-SN-001",
-      "label": "Potato Chips Invented",
-      "year": 1853,
-      "fact": "Thin fried potato slices traditionally linked to Saratoga Springs, New York."
+      "id": "NA-EX-001",
+      "label": "Dodo Bird Extinction",
+      "year": 1681,
+      "fact": "Flightless bird endemic to Mauritius went extinct in the late 17th century."
     },
     {
-      "id": "FD-CD-001",
-      "label": "Tootsie Roll Introduced",
-      "year": 1896,
-      "fact": "Leo Hirshfield created the chocolate-flavored chewy candy in New York."
+      "id": "NA-EX-002",
+      "label": "Steller's Sea Cow Extinction",
+      "year": 1768,
+      "fact": "Large Arctic sirenian hunted to extinction within decades of European discovery."
     },
     {
-      "id": "FD-SN-003",
-      "label": "Oreo Cookie Introduced",
-      "year": 1912,
-      "fact": "Nabisco debuted the sandwich cookie in 1912."
+      "id": "NA-ND-004",
+      "label": "Krakatoa Eruption",
+      "year": 1883,
+      "fact": "Massive volcanic explosion in the Sunda Strait heard thousands of miles away."
     },
     {
-      "id": "FD-FF-001",
-      "label": "White Castle Founded",
-      "year": 1921,
-      "fact": "Opened in Wichita, Kansas, pioneering small square burgers and chain service."
+      "id": "NA-NP-002",
+      "label": "Banff National Park Established",
+      "year": 1885,
+      "fact": "Canada's oldest national park, located in the Rocky Mountains."
     },
     {
-      "id": "FD-CD-004",
-      "label": "Snickers Candy Bar Introduced",
-      "year": 1930,
-      "fact": "Mars introduced the nougat, caramel, and peanut chocolate bar."
+      "id": "NA-EX-005",
+      "label": "Carolina Parakeet Last Bird Dies",
+      "year": 1918,
+      "fact": "Last known bird died at the Cincinnati Zoo, native to the eastern U.S.."
     },
     {
-      "id": "FD-FF-005",
-      "label": "First McDonald's Franchise",
-      "year": 1955,
-      "fact": "Ray Kroc opened the Des Plaines, Illinois location."
+      "id": "NA-NP-005",
+      "label": "Grand Canyon National Park Established",
+      "year": 1919,
+      "fact": "Protected the dramatic mile-deep gorge carved by the Colorado River."
     },
     {
-      "id": "FD-FF-006",
-      "label": "Taco Bell Founded",
-      "year": 1962,
-      "fact": "Glen Bell opened the first Taco Bell in Downey, California."
+      "id": "NA-NP-008",
+      "label": "Galapagos National Park Established",
+      "year": 1959,
+      "fact": "Protected the volcanic archipelago famous for endemic wildlife."
     },
     {
-      "id": "FD-FF-007",
-      "label": "Wendy's Founded",
-      "year": 1969,
-      "fact": "Dave Thomas opened the first Wendy's Old Fashioned Hamburgers in Columbus, Ohio."
+      "id": "NA-ND-008",
+      "label": "Indian Ocean Tsunami",
+      "year": 2004,
+      "fact": "Megathrust earthquake off Sumatra triggered deadly Indian Ocean tsunamis."
     },
     {
-      "id": "FD-FF-008",
-      "label": "Starbucks First Store",
-      "year": 1971,
-      "fact": "Opened in Seattle's Pike Place Market."
+      "id": "NA-EX-008",
+      "label": "West African Black Rhino Declared Extinct",
+      "year": 2011,
+      "fact": "IUCN declared the subspecies extinct after years without sightings."
     }
   ]
 }
