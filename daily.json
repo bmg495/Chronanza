@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-07",
-  "puzzleNumber": 19,
-  "id": "2026-12-07-nature-&-animals",
-  "theme": "Nature & Animals",
+  "date": "2026-12-08",
+  "puzzleNumber": 20,
+  "id": "2026-12-08-technology",
+  "theme": "Technology",
   "events": [
     {
-      "id": "NA-EX-001",
-      "label": "Dodo Bird Extinction",
-      "year": 1681,
-      "fact": "Flightless bird endemic to Mauritius went extinct in the late 17th century."
+      "id": "TC-MD-001",
+      "label": "Edward Jenner Smallpox Vaccine",
+      "year": 1796,
+      "fact": "Demonstrated inoculation using cowpox material to protect against smallpox."
     },
     {
-      "id": "NA-EX-002",
-      "label": "Steller's Sea Cow Extinction",
-      "year": 1768,
-      "fact": "Large Arctic sirenian hunted to extinction within decades of European discovery."
+      "id": "TC-MD-003",
+      "label": "Germ Theory Advances (Pasteur)",
+      "year": 1861,
+      "fact": "Louis Pasteur's swan-neck flask experiments helped refute spontaneous generation."
     },
     {
-      "id": "NA-ND-004",
-      "label": "Krakatoa Eruption",
-      "year": 1883,
-      "fact": "Massive volcanic explosion in the Sunda Strait heard thousands of miles away."
+      "id": "TC-MD-006",
+      "label": "Penicillin Discovered",
+      "year": 1928,
+      "fact": "Alexander Fleming discovered penicillin, ushering in the antibiotic era."
     },
     {
-      "id": "NA-NP-002",
-      "label": "Banff National Park Established",
-      "year": 1885,
-      "fact": "Canada's oldest national park, located in the Rocky Mountains."
+      "id": "TC-SD-001",
+      "label": "Sputnik 1 Launched",
+      "year": 1957,
+      "fact": "First artificial satellite placed into Earth orbit."
     },
     {
-      "id": "NA-EX-005",
-      "label": "Carolina Parakeet Last Bird Dies",
-      "year": 1918,
-      "fact": "Last known bird died at the Cincinnati Zoo, native to the eastern U.S.."
+      "id": "TC-SD-004",
+      "label": "Mariner 2 Flies Past Venus",
+      "year": 1962,
+      "fact": "First successful spacecraft flyby of another planet."
     },
     {
-      "id": "NA-NP-005",
-      "label": "Grand Canyon National Park Established",
-      "year": 1919,
-      "fact": "Protected the dramatic mile-deep gorge carved by the Colorado River."
+      "id": "TC-SJ-007",
+      "label": "Mir Space Station Core Launched",
+      "year": 1986,
+      "fact": "Long-duration modular space station operated by the Soviet Union and Russia."
     },
     {
-      "id": "NA-NP-008",
-      "label": "Galapagos National Park Established",
-      "year": 1959,
-      "fact": "Protected the volcanic archipelago famous for endemic wildlife."
+      "id": "TC-SD-007",
+      "label": "Hubble Space Telescope Launched",
+      "year": 1990,
+      "fact": "Space observatory deployed in low Earth orbit."
     },
     {
-      "id": "NA-ND-008",
-      "label": "Indian Ocean Tsunami",
-      "year": 2004,
-      "fact": "Megathrust earthquake off Sumatra triggered deadly Indian Ocean tsunamis."
+      "id": "TC-SJ-008",
+      "label": "ISS First Crew Expedition 1",
+      "year": 2000,
+      "fact": "First long-duration crew arrived aboard the International Space Station."
     },
     {
-      "id": "NA-EX-008",
-      "label": "West African Black Rhino Declared Extinct",
-      "year": 2011,
-      "fact": "IUCN declared the subspecies extinct after years without sightings."
+      "id": "TC-SD-008",
+      "label": "New Horizons Pluto Flyby",
+      "year": 2015,
+      "fact": "First spacecraft to conduct a close flyby of Pluto."
     }
   ]
 }

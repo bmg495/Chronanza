@@ -689,8 +689,10 @@
       "label": "Sputnik 1 Launched",
       "year": 1957,
       "fact": "First artificial satellite placed into Earth orbit.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-SD-002",
@@ -721,8 +723,10 @@
       "label": "Mariner 2 Flies Past Venus",
       "year": 1962,
       "fact": "First successful spacecraft flyby of another planet.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-SD-005",
@@ -753,8 +757,10 @@
       "label": "Hubble Space Telescope Launched",
       "year": 1990,
       "fact": "Space observatory deployed in low Earth orbit.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-SD-008",
@@ -763,8 +769,10 @@
       "label": "New Horizons Pluto Flyby",
       "year": 2015,
       "fact": "First spacecraft to conduct a close flyby of Pluto.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-SD-009",
@@ -2217,8 +2225,10 @@
       "label": "Edward Jenner Smallpox Vaccine",
       "year": 1796,
       "fact": "Demonstrated inoculation using cowpox material to protect against smallpox.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-MD-002",
@@ -2239,8 +2249,10 @@
       "label": "Germ Theory Advances (Pasteur)",
       "year": 1861,
       "fact": "Louis Pasteur's swan-neck flask experiments helped refute spontaneous generation.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-MD-004",
@@ -2271,8 +2283,10 @@
       "label": "Penicillin Discovered",
       "year": 1928,
       "fact": "Alexander Fleming discovered penicillin, ushering in the antibiotic era.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-MD-007",
@@ -3175,8 +3189,10 @@
       "label": "Mir Space Station Core Launched",
       "year": 1986,
       "fact": "Long-duration modular space station operated by the Soviet Union and Russia.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-SJ-008",
@@ -3185,8 +3201,10 @@
       "label": "ISS First Crew Expedition 1",
       "year": 2000,
       "fact": "First long-duration crew arrived aboard the International Space Station.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-08",
+      "usageHistory": [
+        "2026-12-08"
+      ]
     },
     {
       "id": "TC-SJ-009",

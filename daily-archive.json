@@ -1116,6 +1116,68 @@
           "fact": "IUCN declared the subspecies extinct after years without sightings."
         }
       ]
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "puzzleNumber": 20,
+      "id": "2026-12-08-technology",
+      "theme": "Technology",
+      "events": [
+        {
+          "id": "TC-MD-001",
+          "label": "Edward Jenner Smallpox Vaccine",
+          "year": 1796,
+          "fact": "Demonstrated inoculation using cowpox material to protect against smallpox."
+        },
+        {
+          "id": "TC-MD-003",
+          "label": "Germ Theory Advances (Pasteur)",
+          "year": 1861,
+          "fact": "Louis Pasteur's swan-neck flask experiments helped refute spontaneous generation."
+        },
+        {
+          "id": "TC-MD-006",
+          "label": "Penicillin Discovered",
+          "year": 1928,
+          "fact": "Alexander Fleming discovered penicillin, ushering in the antibiotic era."
+        },
+        {
+          "id": "TC-SD-001",
+          "label": "Sputnik 1 Launched",
+          "year": 1957,
+          "fact": "First artificial satellite placed into Earth orbit."
+        },
+        {
+          "id": "TC-SD-004",
+          "label": "Mariner 2 Flies Past Venus",
+          "year": 1962,
+          "fact": "First successful spacecraft flyby of another planet."
+        },
+        {
+          "id": "TC-SJ-007",
+          "label": "Mir Space Station Core Launched",
+          "year": 1986,
+          "fact": "Long-duration modular space station operated by the Soviet Union and Russia."
+        },
+        {
+          "id": "TC-SD-007",
+          "label": "Hubble Space Telescope Launched",
+          "year": 1990,
+          "fact": "Space observatory deployed in low Earth orbit."
+        },
+        {
+          "id": "TC-SJ-008",
+          "label": "ISS First Crew Expedition 1",
+          "year": 2000,
+          "fact": "First long-duration crew arrived aboard the International Space Station."
+        },
+        {
+          "id": "TC-SD-008",
+          "label": "New Horizons Pluto Flyby",
+          "year": 2015,
+          "fact": "First spacecraft to conduct a close flyby of Pluto."
+        }
+      ]
     }
   }
 }
