@@ -1178,6 +1178,68 @@
           "fact": "First spacecraft to conduct a close flyby of Pluto."
         }
       ]
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "puzzleNumber": 21,
+      "id": "2026-12-09-themed-history",
+      "theme": "Themed History",
+      "events": [
+        {
+          "id": "TH-SW-001",
+          "label": "Mary Rose Sinks",
+          "year": 1545,
+          "fact": "Tudor warship sank in the Solent off Portsmouth within view of King Henry VIII."
+        },
+        {
+          "id": "TH-WH-002",
+          "label": "Marie Curie Second Nobel Prize",
+          "year": 1911,
+          "fact": "Won the Nobel Prize in Chemistry after earlier winning in Physics."
+        },
+        {
+          "id": "TH-SW-005",
+          "label": "RMS Titanic Sinks",
+          "year": 1912,
+          "fact": "Struck an iceberg in the North Atlantic on its maiden voyage."
+        },
+        {
+          "id": "TH-BH-002",
+          "label": "Tulsa Race Massacre",
+          "year": 1921,
+          "fact": "Destructive attack on the Greenwood district in Tulsa, Oklahoma."
+        },
+        {
+          "id": "TH-SW-007",
+          "label": "Bismarck Sunk in Atlantic",
+          "year": 1941,
+          "fact": "German battleship sunk by British naval forces during World War II."
+        },
+        {
+          "id": "TH-BH-003",
+          "label": "Jackie Robinson Breaks Color Line",
+          "year": 1947,
+          "fact": "Debuted with the Brooklyn Dodgers in Major League Baseball."
+        },
+        {
+          "id": "TH-BH-006",
+          "label": "March on Washington",
+          "year": 1963,
+          "fact": "Over 250,000 gathered in Washington, D.C., where Dr. Martin Luther King Jr. spoke."
+        },
+        {
+          "id": "TH-BH-007",
+          "label": "Civil Rights Act Signed",
+          "year": 1964,
+          "fact": "Outlawed discrimination based on race, color, religion, sex, or national origin."
+        },
+        {
+          "id": "TH-WH-009",
+          "label": "Kamala Harris Sworn In as VP",
+          "year": 2021,
+          "fact": "Became the first female, African American, and South Asian American U.S. Vice President."
+        }
+      ]
     }
   }
 }

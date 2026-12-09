@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-08",
-  "puzzleNumber": 20,
-  "id": "2026-12-08-technology",
-  "theme": "Technology",
+  "date": "2026-12-09",
+  "puzzleNumber": 21,
+  "id": "2026-12-09-themed-history",
+  "theme": "Themed History",
   "events": [
     {
-      "id": "TC-MD-001",
-      "label": "Edward Jenner Smallpox Vaccine",
-      "year": 1796,
-      "fact": "Demonstrated inoculation using cowpox material to protect against smallpox."
+      "id": "TH-SW-001",
+      "label": "Mary Rose Sinks",
+      "year": 1545,
+      "fact": "Tudor warship sank in the Solent off Portsmouth within view of King Henry VIII."
     },
     {
-      "id": "TC-MD-003",
-      "label": "Germ Theory Advances (Pasteur)",
-      "year": 1861,
-      "fact": "Louis Pasteur's swan-neck flask experiments helped refute spontaneous generation."
+      "id": "TH-WH-002",
+      "label": "Marie Curie Second Nobel Prize",
+      "year": 1911,
+      "fact": "Won the Nobel Prize in Chemistry after earlier winning in Physics."
     },
     {
-      "id": "TC-MD-006",
-      "label": "Penicillin Discovered",
-      "year": 1928,
-      "fact": "Alexander Fleming discovered penicillin, ushering in the antibiotic era."
+      "id": "TH-SW-005",
+      "label": "RMS Titanic Sinks",
+      "year": 1912,
+      "fact": "Struck an iceberg in the North Atlantic on its maiden voyage."
     },
     {
-      "id": "TC-SD-001",
-      "label": "Sputnik 1 Launched",
-      "year": 1957,
-      "fact": "First artificial satellite placed into Earth orbit."
+      "id": "TH-BH-002",
+      "label": "Tulsa Race Massacre",
+      "year": 1921,
+      "fact": "Destructive attack on the Greenwood district in Tulsa, Oklahoma."
     },
     {
-      "id": "TC-SD-004",
-      "label": "Mariner 2 Flies Past Venus",
-      "year": 1962,
-      "fact": "First successful spacecraft flyby of another planet."
+      "id": "TH-SW-007",
+      "label": "Bismarck Sunk in Atlantic",
+      "year": 1941,
+      "fact": "German battleship sunk by British naval forces during World War II."
     },
     {
-      "id": "TC-SJ-007",
-      "label": "Mir Space Station Core Launched",
-      "year": 1986,
-      "fact": "Long-duration modular space station operated by the Soviet Union and Russia."
+      "id": "TH-BH-003",
+      "label": "Jackie Robinson Breaks Color Line",
+      "year": 1947,
+      "fact": "Debuted with the Brooklyn Dodgers in Major League Baseball."
     },
     {
-      "id": "TC-SD-007",
-      "label": "Hubble Space Telescope Launched",
-      "year": 1990,
-      "fact": "Space observatory deployed in low Earth orbit."
+      "id": "TH-BH-006",
+      "label": "March on Washington",
+      "year": 1963,
+      "fact": "Over 250,000 gathered in Washington, D.C., where Dr. Martin Luther King Jr. spoke."
     },
     {
-      "id": "TC-SJ-008",
-      "label": "ISS First Crew Expedition 1",
-      "year": 2000,
-      "fact": "First long-duration crew arrived aboard the International Space Station."
+      "id": "TH-BH-007",
+      "label": "Civil Rights Act Signed",
+      "year": 1964,
+      "fact": "Outlawed discrimination based on race, color, religion, sex, or national origin."
     },
     {
-      "id": "TC-SD-008",
-      "label": "New Horizons Pluto Flyby",
-      "year": 2015,
-      "fact": "First spacecraft to conduct a close flyby of Pluto."
+      "id": "TH-WH-009",
+      "label": "Kamala Harris Sworn In as VP",
+      "year": 2021,
+      "fact": "Became the first female, African American, and South Asian American U.S. Vice President."
     }
   ]
 }
