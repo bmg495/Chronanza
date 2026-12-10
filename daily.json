@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-09",
-  "puzzleNumber": 21,
-  "id": "2026-12-09-themed-history",
+  "date": "2026-12-10",
+  "puzzleNumber": 22,
+  "id": "2026-12-10-themed-history",
   "theme": "Themed History",
   "events": [
     {
-      "id": "TH-SW-001",
-      "label": "Mary Rose Sinks",
-      "year": 1545,
-      "fact": "Tudor warship sank in the Solent off Portsmouth within view of King Henry VIII."
+      "id": "TH-SW-002",
+      "label": "Vasa Capsizes on Maiden Voyage",
+      "year": 1628,
+      "fact": "Swedish warship sank shortly after leaving Stockholm harbor due to top-heaviness."
     },
     {
-      "id": "TH-WH-002",
-      "label": "Marie Curie Second Nobel Prize",
-      "year": 1911,
-      "fact": "Won the Nobel Prize in Chemistry after earlier winning in Physics."
+      "id": "TH-SW-003",
+      "label": "HMS Beagle Voyage Concludes",
+      "year": 1836,
+      "fact": "Charles Darwin returned aboard HMS Beagle after charting South America and the Pacific."
     },
     {
-      "id": "TH-SW-005",
-      "label": "RMS Titanic Sinks",
-      "year": 1912,
-      "fact": "Struck an iceberg in the North Atlantic on its maiden voyage."
+      "id": "TH-SW-004",
+      "label": "SS Arctic Sinks",
+      "year": 1854,
+      "fact": "Atlantic liner collided off Newfoundland with heavy loss of life."
     },
     {
-      "id": "TH-BH-002",
-      "label": "Tulsa Race Massacre",
-      "year": 1921,
-      "fact": "Destructive attack on the Greenwood district in Tulsa, Oklahoma."
+      "id": "TH-WH-005",
+      "label": "Rosalind Franklin Photo 51",
+      "year": 1952,
+      "fact": "X-ray diffraction image key to understanding DNA's double-helix structure."
     },
     {
-      "id": "TH-SW-007",
-      "label": "Bismarck Sunk in Atlantic",
-      "year": 1941,
-      "fact": "German battleship sunk by British naval forces during World War II."
+      "id": "TH-BH-004",
+      "label": "Brown v. Board of Education",
+      "year": 1954,
+      "fact": "Supreme Court ruled racial segregation in public schools unconstitutional."
     },
     {
-      "id": "TH-BH-003",
-      "label": "Jackie Robinson Breaks Color Line",
-      "year": 1947,
-      "fact": "Debuted with the Brooklyn Dodgers in Major League Baseball."
+      "id": "TH-SW-008",
+      "label": "Andrea Doria Sinks",
+      "year": 1956,
+      "fact": "Italian liner sank off Nantucket following a collision with MS Stockholm."
     },
     {
-      "id": "TH-BH-006",
-      "label": "March on Washington",
-      "year": 1963,
-      "fact": "Over 250,000 gathered in Washington, D.C., where Dr. Martin Luther King Jr. spoke."
+      "id": "TH-BH-008",
+      "label": "Thurgood Marshall Appointed",
+      "year": 1967,
+      "fact": "Became the first African American justice on the U.S. Supreme Court."
     },
     {
-      "id": "TH-BH-007",
-      "label": "Civil Rights Act Signed",
-      "year": 1964,
-      "fact": "Outlawed discrimination based on race, color, religion, sex, or national origin."
+      "id": "TH-WH-006",
+      "label": "Sandra Day O'Connor Appointed",
+      "year": 1981,
+      "fact": "Became the first woman to serve as a U.S. Supreme Court Justice."
     },
     {
-      "id": "TH-WH-009",
-      "label": "Kamala Harris Sworn In as VP",
-      "year": 2021,
-      "fact": "Became the first female, African American, and South Asian American U.S. Vice President."
+      "id": "TH-BH-009",
+      "label": "Barack Obama Elected President",
+      "year": 2008,
+      "fact": "Elected as the first African American President of the United States."
     }
   ]
 }

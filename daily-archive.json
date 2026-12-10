@@ -1240,6 +1240,68 @@
           "fact": "Became the first female, African American, and South Asian American U.S. Vice President."
         }
       ]
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "puzzleNumber": 22,
+      "id": "2026-12-10-themed-history",
+      "theme": "Themed History",
+      "events": [
+        {
+          "id": "TH-SW-002",
+          "label": "Vasa Capsizes on Maiden Voyage",
+          "year": 1628,
+          "fact": "Swedish warship sank shortly after leaving Stockholm harbor due to top-heaviness."
+        },
+        {
+          "id": "TH-SW-003",
+          "label": "HMS Beagle Voyage Concludes",
+          "year": 1836,
+          "fact": "Charles Darwin returned aboard HMS Beagle after charting South America and the Pacific."
+        },
+        {
+          "id": "TH-SW-004",
+          "label": "SS Arctic Sinks",
+          "year": 1854,
+          "fact": "Atlantic liner collided off Newfoundland with heavy loss of life."
+        },
+        {
+          "id": "TH-WH-005",
+          "label": "Rosalind Franklin Photo 51",
+          "year": 1952,
+          "fact": "X-ray diffraction image key to understanding DNA's double-helix structure."
+        },
+        {
+          "id": "TH-BH-004",
+          "label": "Brown v. Board of Education",
+          "year": 1954,
+          "fact": "Supreme Court ruled racial segregation in public schools unconstitutional."
+        },
+        {
+          "id": "TH-SW-008",
+          "label": "Andrea Doria Sinks",
+          "year": 1956,
+          "fact": "Italian liner sank off Nantucket following a collision with MS Stockholm."
+        },
+        {
+          "id": "TH-BH-008",
+          "label": "Thurgood Marshall Appointed",
+          "year": 1967,
+          "fact": "Became the first African American justice on the U.S. Supreme Court."
+        },
+        {
+          "id": "TH-WH-006",
+          "label": "Sandra Day O'Connor Appointed",
+          "year": 1981,
+          "fact": "Became the first woman to serve as a U.S. Supreme Court Justice."
+        },
+        {
+          "id": "TH-BH-009",
+          "label": "Barack Obama Elected President",
+          "year": 2008,
+          "fact": "Elected as the first African American President of the United States."
+        }
+      ]
     }
   }
 }
