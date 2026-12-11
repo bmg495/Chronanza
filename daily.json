@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-10",
-  "puzzleNumber": 22,
-  "id": "2026-12-10-themed-history",
-  "theme": "Themed History",
+  "date": "2026-12-11",
+  "puzzleNumber": 23,
+  "id": "2026-12-11-toys-&-videogames",
+  "theme": "Toys & Videogames",
   "events": [
     {
-      "id": "TH-SW-002",
-      "label": "Vasa Capsizes on Maiden Voyage",
-      "year": 1628,
-      "fact": "Swedish warship sank shortly after leaving Stockholm harbor due to top-heaviness."
+      "id": "TVG-FG-001",
+      "label": "Pong Arcade Release",
+      "year": 1972,
+      "fact": "Atari's table-tennis arcade game helped launch commercial video games."
     },
     {
-      "id": "TH-SW-003",
-      "label": "HMS Beagle Voyage Concludes",
-      "year": 1836,
-      "fact": "Charles Darwin returned aboard HMS Beagle after charting South America and the Pacific."
+      "id": "TVG-TR-007",
+      "label": "Rubik's Cube Invented",
+      "year": 1974,
+      "fact": "Ernő Rubik created the 3D combination puzzle in Budapest."
     },
     {
-      "id": "TH-SW-004",
-      "label": "SS Arctic Sinks",
-      "year": 1854,
-      "fact": "Atlantic liner collided off Newfoundland with heavy loss of life."
+      "id": "TVG-FG-002",
+      "label": "Space Invaders Arcade Release",
+      "year": 1978,
+      "fact": "Taito's shooter became a massive arcade hit in Japan and worldwide."
     },
     {
-      "id": "TH-WH-005",
-      "label": "Rosalind Franklin Photo 51",
-      "year": 1952,
-      "fact": "X-ray diffraction image key to understanding DNA's double-helix structure."
+      "id": "TVG-TR-008",
+      "label": "Cabbage Patch Kids Craze",
+      "year": 1983,
+      "fact": "Soft-sculptured dolls became a major holiday shopping phenomenon."
     },
     {
-      "id": "TH-BH-004",
-      "label": "Brown v. Board of Education",
-      "year": 1954,
-      "fact": "Supreme Court ruled racial segregation in public schools unconstitutional."
+      "id": "TVG-FG-005",
+      "label": "Tetris Game Boy Bundle",
+      "year": 1989,
+      "fact": "Puzzle game became a phenomenon alongside Nintendo's handheld."
     },
     {
-      "id": "TH-SW-008",
-      "label": "Andrea Doria Sinks",
-      "year": 1956,
-      "fact": "Italian liner sank off Nantucket following a collision with MS Stockholm."
+      "id": "TVG-FG-006",
+      "label": "Doom Shareware Release",
+      "year": 1993,
+      "fact": "First-person shooter that popularized PC multiplayer and modding."
     },
     {
-      "id": "TH-BH-008",
-      "label": "Thurgood Marshall Appointed",
-      "year": 1967,
-      "fact": "Became the first African American justice on the U.S. Supreme Court."
+      "id": "TVG-CN-005",
+      "label": "Original PlayStation Launches",
+      "year": 1994,
+      "fact": "Sony entered home consoles with CD-ROM media."
     },
     {
-      "id": "TH-WH-006",
-      "label": "Sandra Day O'Connor Appointed",
-      "year": 1981,
-      "fact": "Became the first woman to serve as a U.S. Supreme Court Justice."
+      "id": "TVG-CN-006",
+      "label": "PlayStation 2 Launches",
+      "year": 2000,
+      "fact": "Became the best-selling home video game console of all time."
     },
     {
-      "id": "TH-BH-009",
-      "label": "Barack Obama Elected President",
-      "year": 2008,
-      "fact": "Elected as the first African American President of the United States."
+      "id": "TVG-CN-008",
+      "label": "Nintendo Wii Launches",
+      "year": 2006,
+      "fact": "Introduced accessible motion-sensing controllers."
     }
   ]
 }

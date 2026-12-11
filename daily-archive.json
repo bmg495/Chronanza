@@ -1302,6 +1302,68 @@
           "fact": "Elected as the first African American President of the United States."
         }
       ]
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "puzzleNumber": 23,
+      "id": "2026-12-11-toys-&-videogames",
+      "theme": "Toys & Videogames",
+      "events": [
+        {
+          "id": "TVG-FG-001",
+          "label": "Pong Arcade Release",
+          "year": 1972,
+          "fact": "Atari's table-tennis arcade game helped launch commercial video games."
+        },
+        {
+          "id": "TVG-TR-007",
+          "label": "Rubik's Cube Invented",
+          "year": 1974,
+          "fact": "Ernő Rubik created the 3D combination puzzle in Budapest."
+        },
+        {
+          "id": "TVG-FG-002",
+          "label": "Space Invaders Arcade Release",
+          "year": 1978,
+          "fact": "Taito's shooter became a massive arcade hit in Japan and worldwide."
+        },
+        {
+          "id": "TVG-TR-008",
+          "label": "Cabbage Patch Kids Craze",
+          "year": 1983,
+          "fact": "Soft-sculptured dolls became a major holiday shopping phenomenon."
+        },
+        {
+          "id": "TVG-FG-005",
+          "label": "Tetris Game Boy Bundle",
+          "year": 1989,
+          "fact": "Puzzle game became a phenomenon alongside Nintendo's handheld."
+        },
+        {
+          "id": "TVG-FG-006",
+          "label": "Doom Shareware Release",
+          "year": 1993,
+          "fact": "First-person shooter that popularized PC multiplayer and modding."
+        },
+        {
+          "id": "TVG-CN-005",
+          "label": "Original PlayStation Launches",
+          "year": 1994,
+          "fact": "Sony entered home consoles with CD-ROM media."
+        },
+        {
+          "id": "TVG-CN-006",
+          "label": "PlayStation 2 Launches",
+          "year": 2000,
+          "fact": "Became the best-selling home video game console of all time."
+        },
+        {
+          "id": "TVG-CN-008",
+          "label": "Nintendo Wii Launches",
+          "year": 2006,
+          "fact": "Introduced accessible motion-sensing controllers."
+        }
+      ]
     }
   }
 }
