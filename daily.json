@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-11",
-  "puzzleNumber": 23,
-  "id": "2026-12-11-toys-&-videogames",
+  "date": "2026-12-12",
+  "puzzleNumber": 24,
+  "id": "2026-12-12-toys-&-videogames",
   "theme": "Toys & Videogames",
   "events": [
     {
-      "id": "TVG-FG-001",
-      "label": "Pong Arcade Release",
-      "year": 1972,
-      "fact": "Atari's table-tennis arcade game helped launch commercial video games."
+      "id": "TVG-TR-004",
+      "label": "LEGO Plastic Brick Patented",
+      "year": 1958,
+      "fact": "Modern interlocking stud-and-tube LEGO brick design introduced."
     },
     {
-      "id": "TVG-TR-007",
-      "label": "Rubik's Cube Invented",
-      "year": 1974,
-      "fact": "Ernő Rubik created the 3D combination puzzle in Budapest."
+      "id": "TVG-TR-006",
+      "label": "Hot Wheels Introduced",
+      "year": 1968,
+      "fact": "Mattel launched die-cast toy cars with low-friction axles and orange track."
     },
     {
-      "id": "TVG-FG-002",
-      "label": "Space Invaders Arcade Release",
-      "year": 1978,
-      "fact": "Taito's shooter became a massive arcade hit in Japan and worldwide."
+      "id": "TVG-FG-003",
+      "label": "Pac-Man Arcade Debut",
+      "year": 1980,
+      "fact": "Namco's maze game became one of gaming's most recognizable icons."
     },
     {
-      "id": "TVG-TR-008",
-      "label": "Cabbage Patch Kids Craze",
-      "year": 1983,
-      "fact": "Soft-sculptured dolls became a major holiday shopping phenomenon."
+      "id": "TVG-CN-003",
+      "label": "NES Launches in North America",
+      "year": 1985,
+      "fact": "Nintendo's 8-bit console helped revive the video game market."
     },
     {
-      "id": "TVG-FG-005",
-      "label": "Tetris Game Boy Bundle",
+      "id": "TVG-CN-004",
+      "label": "Sega Genesis Launches in North America",
       "year": 1989,
-      "fact": "Puzzle game became a phenomenon alongside Nintendo's handheld."
+      "fact": "16-bit console competing directly with Nintendo in the console wars."
     },
     {
-      "id": "TVG-FG-006",
-      "label": "Doom Shareware Release",
+      "id": "TVG-TR-009",
+      "label": "Beanie Babies Launched",
       "year": 1993,
-      "fact": "First-person shooter that popularized PC multiplayer and modding."
+      "fact": "Ty Warner introduced plush beanbag animals collected widely in the 1990s."
     },
     {
-      "id": "TVG-CN-005",
-      "label": "Original PlayStation Launches",
-      "year": 1994,
-      "fact": "Sony entered home consoles with CD-ROM media."
+      "id": "TVG-FG-008",
+      "label": "Minecraft Public Alpha",
+      "year": 2009,
+      "fact": "Sandbox creation game that grew into the best-selling video game ever."
     },
     {
-      "id": "TVG-CN-006",
-      "label": "PlayStation 2 Launches",
-      "year": 2000,
-      "fact": "Became the best-selling home video game console of all time."
+      "id": "TVG-CN-009",
+      "label": "Nintendo Switch Launches",
+      "year": 2017,
+      "fact": "Hybrid home and portable console design."
     },
     {
-      "id": "TVG-CN-008",
-      "label": "Nintendo Wii Launches",
-      "year": 2006,
-      "fact": "Introduced accessible motion-sensing controllers."
+      "id": "TVG-FG-009",
+      "label": "Elden Ring Released",
+      "year": 2022,
+      "fact": "Open-world action RPG from FromSoftware winning Game of the Year honors."
     }
   ]
 }
