@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-12",
-  "puzzleNumber": 24,
-  "id": "2026-12-12-toys-&-videogames",
-  "theme": "Toys & Videogames",
+  "date": "2026-12-13",
+  "puzzleNumber": 25,
+  "id": "2026-12-13-world-history",
+  "theme": "World History",
   "events": [
     {
-      "id": "TVG-TR-004",
-      "label": "LEGO Plastic Brick Patented",
-      "year": 1958,
-      "fact": "Modern interlocking stud-and-tube LEGO brick design introduced."
+      "id": "WH-FB-003",
+      "label": "Battle of Agincourt",
+      "year": 1415,
+      "fact": "Henry V's smaller English force achieved a major victory against French knights."
     },
     {
-      "id": "TVG-TR-006",
-      "label": "Hot Wheels Introduced",
-      "year": 1968,
-      "fact": "Mattel launched die-cast toy cars with low-friction axles and orange track."
+      "id": "WH-UW-001",
+      "label": "American Revolutionary War Begins",
+      "year": 1775,
+      "fact": "Armed conflict began with the Battles of Lexington and Concord seeking independence from Britain."
     },
     {
-      "id": "TVG-FG-003",
-      "label": "Pac-Man Arcade Debut",
-      "year": 1980,
-      "fact": "Namco's maze game became one of gaming's most recognizable icons."
+      "id": "WH-CI-002",
+      "label": "Haiti Independence Declared",
+      "year": 1804,
+      "fact": "Former French colony of Saint-Domingue became the first Black republic."
     },
     {
-      "id": "TVG-CN-003",
-      "label": "NES Launches in North America",
-      "year": 1985,
-      "fact": "Nintendo's 8-bit console helped revive the video game market."
+      "id": "WH-FB-007",
+      "label": "Battle of the Somme",
+      "year": 1916,
+      "fact": "Major World War I offensive marked by prolonged trench warfare."
     },
     {
-      "id": "TVG-CN-004",
-      "label": "Sega Genesis Launches in North America",
-      "year": 1989,
-      "fact": "16-bit console competing directly with Nintendo in the console wars."
+      "id": "WH-CWE-003",
+      "label": "Warsaw Pact Signed",
+      "year": 1955,
+      "fact": "Collective defense treaty signed by the Soviet Union and Eastern Bloc states."
     },
     {
-      "id": "TVG-TR-009",
-      "label": "Beanie Babies Launched",
-      "year": 1993,
-      "fact": "Ty Warner introduced plush beanbag animals collected widely in the 1990s."
+      "id": "WH-CWE-004",
+      "label": "Hungarian Revolution",
+      "year": 1956,
+      "fact": "Nationwide uprising against Soviet-backed rule suppressed by Soviet forces."
     },
     {
-      "id": "TVG-FG-008",
-      "label": "Minecraft Public Alpha",
-      "year": 2009,
-      "fact": "Sandbox creation game that grew into the best-selling video game ever."
+      "id": "WH-CWE-006",
+      "label": "Cuban Missile Crisis",
+      "year": 1962,
+      "fact": "Thirteen-day confrontation over Soviet ballistic missiles in Cuba."
     },
     {
-      "id": "TVG-CN-009",
-      "label": "Nintendo Switch Launches",
-      "year": 2017,
-      "fact": "Hybrid home and portable console design."
+      "id": "WH-CWE-007",
+      "label": "Apollo 11 Moon Landing",
+      "year": 1969,
+      "fact": "U.S. astronauts landed on the Moon during the Cold War Space Race."
     },
     {
-      "id": "TVG-FG-009",
-      "label": "Elden Ring Released",
-      "year": 2022,
-      "fact": "Open-world action RPG from FromSoftware winning Game of the Year honors."
+      "id": "WH-CI-009",
+      "label": "South Sudan Independence",
+      "year": 2011,
+      "fact": "Became the world's newest internationally recognized sovereign country."
     }
   ]
 }

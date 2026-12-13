@@ -1426,6 +1426,68 @@
           "fact": "Open-world action RPG from FromSoftware winning Game of the Year honors."
         }
       ]
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "puzzleNumber": 25,
+      "id": "2026-12-13-world-history",
+      "theme": "World History",
+      "events": [
+        {
+          "id": "WH-FB-003",
+          "label": "Battle of Agincourt",
+          "year": 1415,
+          "fact": "Henry V's smaller English force achieved a major victory against French knights."
+        },
+        {
+          "id": "WH-UW-001",
+          "label": "American Revolutionary War Begins",
+          "year": 1775,
+          "fact": "Armed conflict began with the Battles of Lexington and Concord seeking independence from Britain."
+        },
+        {
+          "id": "WH-CI-002",
+          "label": "Haiti Independence Declared",
+          "year": 1804,
+          "fact": "Former French colony of Saint-Domingue became the first Black republic."
+        },
+        {
+          "id": "WH-FB-007",
+          "label": "Battle of the Somme",
+          "year": 1916,
+          "fact": "Major World War I offensive marked by prolonged trench warfare."
+        },
+        {
+          "id": "WH-CWE-003",
+          "label": "Warsaw Pact Signed",
+          "year": 1955,
+          "fact": "Collective defense treaty signed by the Soviet Union and Eastern Bloc states."
+        },
+        {
+          "id": "WH-CWE-004",
+          "label": "Hungarian Revolution",
+          "year": 1956,
+          "fact": "Nationwide uprising against Soviet-backed rule suppressed by Soviet forces."
+        },
+        {
+          "id": "WH-CWE-006",
+          "label": "Cuban Missile Crisis",
+          "year": 1962,
+          "fact": "Thirteen-day confrontation over Soviet ballistic missiles in Cuba."
+        },
+        {
+          "id": "WH-CWE-007",
+          "label": "Apollo 11 Moon Landing",
+          "year": 1969,
+          "fact": "U.S. astronauts landed on the Moon during the Cold War Space Race."
+        },
+        {
+          "id": "WH-CI-009",
+          "label": "South Sudan Independence",
+          "year": 2011,
+          "fact": "Became the world's newest internationally recognized sovereign country."
+        }
+      ]
     }
   }
 }
