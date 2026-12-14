@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-13",
-  "puzzleNumber": 25,
-  "id": "2026-12-13-world-history",
+  "date": "2026-12-14",
+  "puzzleNumber": 26,
+  "id": "2026-12-14-world-history",
   "theme": "World History",
   "events": [
     {
-      "id": "WH-FB-003",
-      "label": "Battle of Agincourt",
-      "year": 1415,
-      "fact": "Henry V's smaller English force achieved a major victory against French knights."
+      "id": "WH-FB-001",
+      "label": "Battle of Marathon",
+      "year": -490,
+      "fact": "Athenian and Plataean forces repelled the first Persian invasion of Greece."
     },
     {
-      "id": "WH-UW-001",
-      "label": "American Revolutionary War Begins",
-      "year": 1775,
-      "fact": "Armed conflict began with the Battles of Lexington and Concord seeking independence from Britain."
+      "id": "WH-FB-005",
+      "label": "Battle of Waterloo",
+      "year": 1815,
+      "fact": "Napoleon Bonaparte suffered his final defeat in Belgium."
     },
     {
-      "id": "WH-CI-002",
-      "label": "Haiti Independence Declared",
-      "year": 1804,
-      "fact": "Former French colony of Saint-Domingue became the first Black republic."
+      "id": "WH-CI-003",
+      "label": "Brazil Independence Declared",
+      "year": 1822,
+      "fact": "Dom Pedro proclaimed Brazil's independence from Portugal."
     },
     {
-      "id": "WH-FB-007",
-      "label": "Battle of the Somme",
-      "year": 1916,
-      "fact": "Major World War I offensive marked by prolonged trench warfare."
+      "id": "WH-FB-006",
+      "label": "Battle of Gettysburg",
+      "year": 1863,
+      "fact": "Turning point of the American Civil War with heavy casualties."
     },
     {
-      "id": "WH-CWE-003",
-      "label": "Warsaw Pact Signed",
-      "year": 1955,
-      "fact": "Collective defense treaty signed by the Soviet Union and Eastern Bloc states."
+      "id": "WH-CI-004",
+      "label": "Canadian Confederation",
+      "year": 1867,
+      "fact": "British North America Act united provinces into the Dominion of Canada."
     },
     {
-      "id": "WH-CWE-004",
-      "label": "Hungarian Revolution",
-      "year": 1956,
-      "fact": "Nationwide uprising against Soviet-backed rule suppressed by Soviet forces."
+      "id": "WH-FB-009",
+      "label": "Battle of Midway",
+      "year": 1942,
+      "fact": "Decisive Pacific naval battle turning the tide in World War II."
     },
     {
-      "id": "WH-CWE-006",
-      "label": "Cuban Missile Crisis",
-      "year": 1962,
-      "fact": "Thirteen-day confrontation over Soviet ballistic missiles in Cuba."
+      "id": "WH-UW-008",
+      "label": "Korean War Begins",
+      "year": 1950,
+      "fact": "Conflict began in June 1950 after North Korea crossed the 38th parallel."
     },
     {
-      "id": "WH-CWE-007",
-      "label": "Apollo 11 Moon Landing",
-      "year": 1969,
-      "fact": "U.S. astronauts landed on the Moon during the Cold War Space Race."
+      "id": "WH-CI-008",
+      "label": "Singapore Independence",
+      "year": 1965,
+      "fact": "Became an independent and sovereign republic in Southeast Asia."
     },
     {
-      "id": "WH-CI-009",
-      "label": "South Sudan Independence",
-      "year": 2011,
-      "fact": "Became the world's newest internationally recognized sovereign country."
+      "id": "WH-CWE-009",
+      "label": "Berlin Wall Falls",
+      "year": 1989,
+      "fact": "Citizens dismantled the barrier in November 1989 as Eastern Europe shifted."
     }
   ]
 }

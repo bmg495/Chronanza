@@ -1488,6 +1488,68 @@
           "fact": "Became the world's newest internationally recognized sovereign country."
         }
       ]
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "puzzleNumber": 26,
+      "id": "2026-12-14-world-history",
+      "theme": "World History",
+      "events": [
+        {
+          "id": "WH-FB-001",
+          "label": "Battle of Marathon",
+          "year": -490,
+          "fact": "Athenian and Plataean forces repelled the first Persian invasion of Greece."
+        },
+        {
+          "id": "WH-FB-005",
+          "label": "Battle of Waterloo",
+          "year": 1815,
+          "fact": "Napoleon Bonaparte suffered his final defeat in Belgium."
+        },
+        {
+          "id": "WH-CI-003",
+          "label": "Brazil Independence Declared",
+          "year": 1822,
+          "fact": "Dom Pedro proclaimed Brazil's independence from Portugal."
+        },
+        {
+          "id": "WH-FB-006",
+          "label": "Battle of Gettysburg",
+          "year": 1863,
+          "fact": "Turning point of the American Civil War with heavy casualties."
+        },
+        {
+          "id": "WH-CI-004",
+          "label": "Canadian Confederation",
+          "year": 1867,
+          "fact": "British North America Act united provinces into the Dominion of Canada."
+        },
+        {
+          "id": "WH-FB-009",
+          "label": "Battle of Midway",
+          "year": 1942,
+          "fact": "Decisive Pacific naval battle turning the tide in World War II."
+        },
+        {
+          "id": "WH-UW-008",
+          "label": "Korean War Begins",
+          "year": 1950,
+          "fact": "Conflict began in June 1950 after North Korea crossed the 38th parallel."
+        },
+        {
+          "id": "WH-CI-008",
+          "label": "Singapore Independence",
+          "year": 1965,
+          "fact": "Became an independent and sovereign republic in Southeast Asia."
+        },
+        {
+          "id": "WH-CWE-009",
+          "label": "Berlin Wall Falls",
+          "year": 1989,
+          "fact": "Citizens dismantled the barrier in November 1989 as Eastern Europe shifted."
+        }
+      ]
     }
   }
 }
