@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-14",
-  "puzzleNumber": 26,
-  "id": "2026-12-14-world-history",
+  "date": "2026-12-15",
+  "puzzleNumber": 27,
+  "id": "2026-12-15-world-history",
   "theme": "World History",
   "events": [
     {
-      "id": "WH-FB-001",
-      "label": "Battle of Marathon",
-      "year": -490,
-      "fact": "Athenian and Plataean forces repelled the first Persian invasion of Greece."
+      "id": "WH-FB-004",
+      "label": "Battle of Trafalgar",
+      "year": 1805,
+      "fact": "Royal Navy victory under Lord Nelson secured British naval dominance."
     },
     {
-      "id": "WH-FB-005",
-      "label": "Battle of Waterloo",
-      "year": 1815,
-      "fact": "Napoleon Bonaparte suffered his final defeat in Belgium."
+      "id": "WH-UW-003",
+      "label": "Mexican-American War Begins",
+      "year": 1846,
+      "fact": "War resulting in major territorial expansion across the American Southwest."
     },
     {
-      "id": "WH-CI-003",
-      "label": "Brazil Independence Declared",
-      "year": 1822,
-      "fact": "Dom Pedro proclaimed Brazil's independence from Portugal."
+      "id": "WH-UW-004",
+      "label": "American Civil War Begins",
+      "year": 1861,
+      "fact": "Conflict erupted at Fort Sumter between Union states and the Confederacy."
     },
     {
-      "id": "WH-FB-006",
-      "label": "Battle of Gettysburg",
-      "year": 1863,
-      "fact": "Turning point of the American Civil War with heavy casualties."
+      "id": "WH-CI-005",
+      "label": "Irish Free State Established",
+      "year": 1922,
+      "fact": "Self-governing dominion formed following the Anglo-Irish Treaty."
     },
     {
-      "id": "WH-CI-004",
-      "label": "Canadian Confederation",
-      "year": 1867,
-      "fact": "British North America Act united provinces into the Dominion of Canada."
+      "id": "WH-UW-007",
+      "label": "U.S. Enters World War II",
+      "year": 1941,
+      "fact": "Declared war on Japan following the attack on Pearl Harbor in December 1941."
     },
     {
-      "id": "WH-FB-009",
-      "label": "Battle of Midway",
-      "year": 1942,
-      "fact": "Decisive Pacific naval battle turning the tide in World War II."
+      "id": "WH-CI-006",
+      "label": "India Independence",
+      "year": 1947,
+      "fact": "Ended British colonial rule and partitioned the region into India and Pakistan."
     },
     {
-      "id": "WH-UW-008",
-      "label": "Korean War Begins",
-      "year": 1950,
-      "fact": "Conflict began in June 1950 after North Korea crossed the 38th parallel."
+      "id": "WH-CWE-001",
+      "label": "Berlin Blockade Begins",
+      "year": 1948,
+      "fact": "Soviet forces blocked land access to West Berlin, prompting the Berlin Airlift."
     },
     {
-      "id": "WH-CI-008",
-      "label": "Singapore Independence",
-      "year": 1965,
-      "fact": "Became an independent and sovereign republic in Southeast Asia."
+      "id": "WH-CI-007",
+      "label": "Ghana Independence",
+      "year": 1957,
+      "fact": "First sub-Saharan African nation to achieve independence from European colonial rule."
     },
     {
-      "id": "WH-CWE-009",
-      "label": "Berlin Wall Falls",
-      "year": 1989,
-      "fact": "Citizens dismantled the barrier in November 1989 as Eastern Europe shifted."
+      "id": "WH-CWE-005",
+      "label": "Berlin Wall Constructed",
+      "year": 1961,
+      "fact": "Barrier erected dividing East and West Berlin."
     }
   ]
 }
