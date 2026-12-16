@@ -621,8 +621,10 @@
       "label": "Home Insurance Building Completed",
       "year": 1885,
       "fact": "Chicago steel-frame building widely recognized as the first skyscraper.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-SK-002",
@@ -665,8 +667,10 @@
       "label": "Empire State Building Opens",
       "year": 1931,
       "fact": "Iconic New York skyscraper that held the world height record for nearly 40 years.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-SK-006",
@@ -675,8 +679,10 @@
       "label": "Willis Tower Completed",
       "year": 1973,
       "fact": "Built in Chicago as Sears Tower using a bundled-tube structural design.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-SK-007",
@@ -697,8 +703,10 @@
       "label": "Taipei 101 Opens",
       "year": 2004,
       "fact": "Bamboo-inspired tower in Taipei that briefly held the world height record.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-SK-009",
@@ -2213,8 +2221,10 @@
       "label": "Botticelli The Birth of Venus",
       "year": 1485,
       "fact": "Iconic mythological tempera painting of Venus emerging on a shell.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-FP-003",
@@ -2223,8 +2233,10 @@
       "label": "Leonardo da Vinci Mona Lisa",
       "year": 1503,
       "fact": "Renaissance portrait renowned for sfumato shading and enigmatic expression.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-FP-004",
@@ -3155,8 +3167,10 @@
       "label": "Temple of Artemis at Ephesus",
       "year": -550,
       "fact": "Greek temple dedicated to Artemis, rebuilt multiple times in antiquity.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-WW-003",
@@ -3177,8 +3191,10 @@
       "label": "Mausoleum at Halicarnassus",
       "year": -351,
       "fact": "Tomb built for Mausolus, giving rise to the term \"mausoleum\".",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-WW-005",
@@ -3199,8 +3215,10 @@
       "label": "Lighthouse of Alexandria Completed",
       "year": -280,
       "fact": "Pharos lighthouse guided sailors into Alexandria's harbor for centuries.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-16",
+      "usageHistory": [
+        "2026-12-16"
+      ]
     },
     {
       "id": "AA-WW-007",

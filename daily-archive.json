@@ -1612,6 +1612,68 @@
           "fact": "Barrier erected dividing East and West Berlin."
         }
       ]
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "puzzleNumber": 28,
+      "id": "2026-12-16-art-&-architecture",
+      "theme": "Art & Architecture",
+      "events": [
+        {
+          "id": "AA-WW-002",
+          "label": "Temple of Artemis at Ephesus",
+          "year": -550,
+          "fact": "Greek temple dedicated to Artemis, rebuilt multiple times in antiquity."
+        },
+        {
+          "id": "AA-WW-004",
+          "label": "Mausoleum at Halicarnassus",
+          "year": -351,
+          "fact": "Tomb built for Mausolus, giving rise to the term \"mausoleum\"."
+        },
+        {
+          "id": "AA-WW-006",
+          "label": "Lighthouse of Alexandria Completed",
+          "year": -280,
+          "fact": "Pharos lighthouse guided sailors into Alexandria's harbor for centuries."
+        },
+        {
+          "id": "AA-FP-002",
+          "label": "Botticelli The Birth of Venus",
+          "year": 1485,
+          "fact": "Iconic mythological tempera painting of Venus emerging on a shell."
+        },
+        {
+          "id": "AA-FP-003",
+          "label": "Leonardo da Vinci Mona Lisa",
+          "year": 1503,
+          "fact": "Renaissance portrait renowned for sfumato shading and enigmatic expression."
+        },
+        {
+          "id": "AA-SK-001",
+          "label": "Home Insurance Building Completed",
+          "year": 1885,
+          "fact": "Chicago steel-frame building widely recognized as the first skyscraper."
+        },
+        {
+          "id": "AA-SK-005",
+          "label": "Empire State Building Opens",
+          "year": 1931,
+          "fact": "Iconic New York skyscraper that held the world height record for nearly 40 years."
+        },
+        {
+          "id": "AA-SK-006",
+          "label": "Willis Tower Completed",
+          "year": 1973,
+          "fact": "Built in Chicago as Sears Tower using a bundled-tube structural design."
+        },
+        {
+          "id": "AA-SK-008",
+          "label": "Taipei 101 Opens",
+          "year": 2004,
+          "fact": "Bamboo-inspired tower in Taipei that briefly held the world height record."
+        }
+      ]
     }
   }
 }
