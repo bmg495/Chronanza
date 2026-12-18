@@ -1736,6 +1736,68 @@
           "fact": "Opened in Dubai as the world's tallest building."
         }
       ]
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "puzzleNumber": 30,
+      "id": "2026-12-18-buisness-&-brands",
+      "theme": "Buisness & Brands",
+      "events": [
+        {
+          "id": "BB-FC-002",
+          "label": "Panic of 1837",
+          "year": 1837,
+          "fact": "Financial crisis in the U.S. followed by bank failures and depression."
+        },
+        {
+          "id": "BB-MC-002",
+          "label": "Standard Oil Founded",
+          "year": 1870,
+          "fact": "John D. Rockefeller established the oil refining giant in Ohio."
+        },
+        {
+          "id": "BB-FC-003",
+          "label": "Panic of 1907",
+          "year": 1907,
+          "fact": "Banking panic in the U.S. helped spur creation of the Federal Reserve."
+        },
+        {
+          "id": "BB-CB-004",
+          "label": "General Motors Founded",
+          "year": 1908,
+          "fact": "William C. Durant organized General Motors in Flint, Michigan."
+        },
+        {
+          "id": "BB-MC-005",
+          "label": "IBM Incorporated",
+          "year": 1911,
+          "fact": "Computing-Tabulating-Recording Company later adopted the IBM name."
+        },
+        {
+          "id": "BB-MC-006",
+          "label": "Walt Disney Productions Founded",
+          "year": 1923,
+          "fact": "Founded by Walt and Roy Disney as an animation studio."
+        },
+        {
+          "id": "BB-MC-008",
+          "label": "Apple Computer Founded",
+          "year": 1976,
+          "fact": "Founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in California."
+        },
+        {
+          "id": "BB-FC-006",
+          "label": "Asian Financial Crisis",
+          "year": 1997,
+          "fact": "Currency and market crisis hit several East and Southeast Asian economies."
+        },
+        {
+          "id": "BB-CB-009",
+          "label": "Tesla Motors Founded",
+          "year": 2003,
+          "fact": "Incorporated in 2003 to accelerate electric vehicle adoption."
+        }
+      ]
     }
   }
 }

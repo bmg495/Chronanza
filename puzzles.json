@@ -333,8 +333,10 @@
       "label": "Standard Oil Founded",
       "year": 1870,
       "fact": "John D. Rockefeller established the oil refining giant in Ohio.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-MC-003",
@@ -367,8 +369,10 @@
       "label": "IBM Incorporated",
       "year": 1911,
       "fact": "Computing-Tabulating-Recording Company later adopted the IBM name.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-MC-006",
@@ -377,8 +381,10 @@
       "label": "Walt Disney Productions Founded",
       "year": 1923,
       "fact": "Founded by Walt and Roy Disney as an animation studio.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-MC-007",
@@ -399,8 +405,10 @@
       "label": "Apple Computer Founded",
       "year": 1976,
       "fact": "Founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in California.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-MC-009",
@@ -1945,8 +1953,10 @@
       "label": "General Motors Founded",
       "year": 1908,
       "fact": "William C. Durant organized General Motors in Flint, Michigan.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-CB-005",
@@ -2003,8 +2013,10 @@
       "label": "Tesla Motors Founded",
       "year": 2003,
       "fact": "Incorporated in 2003 to accelerate electric vehicle adoption.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "NA-NP-001",
@@ -2869,8 +2881,10 @@
       "label": "Panic of 1837",
       "year": 1837,
       "fact": "Financial crisis in the U.S. followed by bank failures and depression.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-FC-003",
@@ -2879,8 +2893,10 @@
       "label": "Panic of 1907",
       "year": 1907,
       "fact": "Banking panic in the U.S. helped spur creation of the Federal Reserve.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-FC-004",
@@ -2913,8 +2929,10 @@
       "label": "Asian Financial Crisis",
       "year": 1997,
       "fact": "Currency and market crisis hit several East and Southeast Asian economies.",
-      "lastUsed": null,
-      "usageHistory": []
+      "lastUsed": "2026-12-18",
+      "usageHistory": [
+        "2026-12-18"
+      ]
     },
     {
       "id": "BB-FC-007",

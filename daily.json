@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-17",
-  "puzzleNumber": 29,
-  "id": "2026-12-17-art-&-architecture",
-  "theme": "Art & Architecture",
+  "date": "2026-12-18",
+  "puzzleNumber": 30,
+  "id": "2026-12-18-buisness-&-brands",
+  "theme": "Buisness & Brands",
   "events": [
     {
-      "id": "AA-WW-001",
-      "label": "Great Pyramid of Giza Completed",
-      "year": -2560,
-      "fact": "Oldest of the Seven Wonders of the Ancient World and the only one still standing."
+      "id": "BB-FC-002",
+      "label": "Panic of 1837",
+      "year": 1837,
+      "fact": "Financial crisis in the U.S. followed by bank failures and depression."
     },
     {
-      "id": "AA-FP-001",
-      "label": "Giotto Scrovegni Chapel Frescoes",
-      "year": 1305,
-      "fact": "Early Renaissance fresco cycle showcasing expressive human emotion and space."
+      "id": "BB-MC-002",
+      "label": "Standard Oil Founded",
+      "year": 1870,
+      "fact": "John D. Rockefeller established the oil refining giant in Ohio."
     },
     {
-      "id": "AA-FP-004",
-      "label": "Michelangelo Sistine Chapel Ceiling",
-      "year": 1512,
-      "fact": "Completed the monumental fresco ceiling in Vatican City."
+      "id": "BB-FC-003",
+      "label": "Panic of 1907",
+      "year": 1907,
+      "fact": "Banking panic in the U.S. helped spur creation of the Federal Reserve."
     },
     {
-      "id": "AA-FP-006",
-      "label": "Goya The Third of May 1808",
-      "year": 1814,
-      "fact": "Powerful painting commemorating resistance to Napoleon's forces in Spain."
+      "id": "BB-CB-004",
+      "label": "General Motors Founded",
+      "year": 1908,
+      "fact": "William C. Durant organized General Motors in Flint, Michigan."
     },
     {
-      "id": "AA-SK-002",
-      "label": "Flatiron Building Completed",
-      "year": 1902,
-      "fact": "Triangular steel-framed building at Fifth Avenue and Broadway in New York."
+      "id": "BB-MC-005",
+      "label": "IBM Incorporated",
+      "year": 1911,
+      "fact": "Computing-Tabulating-Recording Company later adopted the IBM name."
     },
     {
-      "id": "AA-WW-008",
-      "label": "Christ the Redeemer Unveiled",
-      "year": 1931,
-      "fact": "Art Deco statue overlooking Rio de Janeiro atop Corcovado mountain."
+      "id": "BB-MC-006",
+      "label": "Walt Disney Productions Founded",
+      "year": 1923,
+      "fact": "Founded by Walt and Roy Disney as an animation studio."
     },
     {
-      "id": "AA-FP-009",
-      "label": "Pablo Picasso Guernica",
-      "year": 1937,
-      "fact": "Large anti-war mural depicting the bombing of Guernica during the Spanish Civil War."
+      "id": "BB-MC-008",
+      "label": "Apple Computer Founded",
+      "year": 1976,
+      "fact": "Founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in California."
     },
     {
-      "id": "AA-WW-009",
-      "label": "New7Wonders of the World Announced",
-      "year": 2007,
-      "fact": "Global campaign named the modern list of seven wonders in 2007."
+      "id": "BB-FC-006",
+      "label": "Asian Financial Crisis",
+      "year": 1997,
+      "fact": "Currency and market crisis hit several East and Southeast Asian economies."
     },
     {
-      "id": "AA-SK-009",
-      "label": "Burj Khalifa Opens",
-      "year": 2010,
-      "fact": "Opened in Dubai as the world's tallest building."
+      "id": "BB-CB-009",
+      "label": "Tesla Motors Founded",
+      "year": 2003,
+      "fact": "Incorporated in 2003 to accelerate electric vehicle adoption."
     }
   ]
 }
