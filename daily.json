@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-18",
-  "puzzleNumber": 30,
-  "id": "2026-12-18-buisness-&-brands",
-  "theme": "Buisness & Brands",
+  "date": "2026-12-19",
+  "puzzleNumber": 31,
+  "id": "2026-12-19-food",
+  "theme": "Food",
   "events": [
     {
-      "id": "BB-FC-002",
-      "label": "Panic of 1837",
-      "year": 1837,
-      "fact": "Financial crisis in the U.S. followed by bank failures and depression."
+      "id": "FD-SN-002",
+      "label": "Cracker Jack Debuts",
+      "year": 1896,
+      "fact": "Molasses-coated popcorn and peanuts snack introduced at the World's Columbian Exposition."
     },
     {
-      "id": "BB-MC-002",
-      "label": "Standard Oil Founded",
-      "year": 1870,
-      "fact": "John D. Rockefeller established the oil refining giant in Ohio."
+      "id": "FD-CD-003",
+      "label": "Baby Ruth Candy Bar Introduced",
+      "year": 1921,
+      "fact": "Curtiss Candy Company introduced the peanut, caramel, and chocolate bar."
     },
     {
-      "id": "BB-FC-003",
-      "label": "Panic of 1907",
-      "year": 1907,
-      "fact": "Banking panic in the U.S. helped spur creation of the Federal Reserve."
+      "id": "FD-SN-004",
+      "label": "Fritos Corn Chips Introduced",
+      "year": 1932,
+      "fact": "Elmer Doolin launched corn chips in San Antonio, Texas."
     },
     {
-      "id": "BB-CB-004",
-      "label": "General Motors Founded",
-      "year": 1908,
-      "fact": "William C. Durant organized General Motors in Flint, Michigan."
+      "id": "FD-SN-005",
+      "label": "Cheetos Introduced",
+      "year": 1948,
+      "fact": "Frito-Lay introduced cheese-flavored puffed corn snacks."
     },
     {
-      "id": "BB-MC-005",
-      "label": "IBM Incorporated",
-      "year": 1911,
-      "fact": "Computing-Tabulating-Recording Company later adopted the IBM name."
+      "id": "FD-FF-003",
+      "label": "KFC Original Franchise",
+      "year": 1952,
+      "fact": "Harland Sanders opened the first franchised Kentucky Fried Chicken in Utah."
     },
     {
-      "id": "BB-MC-006",
-      "label": "Walt Disney Productions Founded",
-      "year": 1923,
-      "fact": "Founded by Walt and Roy Disney as an animation studio."
+      "id": "FD-FF-004",
+      "label": "Burger King Founded",
+      "year": 1954,
+      "fact": "Established in Miami, Florida, introducing the Whopper in 1957."
     },
     {
-      "id": "BB-MC-008",
-      "label": "Apple Computer Founded",
-      "year": 1976,
-      "fact": "Founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in California."
+      "id": "FD-SN-007",
+      "label": "Goldfish Crackers Debut",
+      "year": 1962,
+      "fact": "Pepperidge Farm introduced bite-sized fish-shaped crackers."
     },
     {
-      "id": "BB-FC-006",
-      "label": "Asian Financial Crisis",
-      "year": 1997,
-      "fact": "Currency and market crisis hit several East and Southeast Asian economies."
+      "id": "FD-SN-008",
+      "label": "Doritos Introduced",
+      "year": 1964,
+      "fact": "Tortilla chip snack debuted at Disneyland before rolling out nationwide."
     },
     {
-      "id": "BB-CB-009",
-      "label": "Tesla Motors Founded",
-      "year": 2003,
-      "fact": "Incorporated in 2003 to accelerate electric vehicle adoption."
+      "id": "FD-CD-009",
+      "label": "Skittles Introduced in North America",
+      "year": 1979,
+      "fact": "Fruit-flavored chewy candies expanded to North America after UK debut."
     }
   ]
 }
