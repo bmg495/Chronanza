@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-20",
-  "puzzleNumber": 32,
-  "id": "2026-12-20-world-history",
-  "theme": "World History",
+  "date": "2026-12-21",
+  "puzzleNumber": 33,
+  "id": "2026-12-21-art-&-architecture",
+  "theme": "Art & Architecture",
   "events": [
     {
-      "id": "WH-WL-002",
-      "label": "Alexander the Great Becomes King",
-      "year": -336,
-      "fact": "Succeeded Philip II of Macedon and built an empire stretching from Greece to India."
+      "id": "AA-LM-001",
+      "label": "Stonehenge Monument Erected in England",
+      "year": -2500,
+      "fact": "Prehistoric megalithic stone circle was erected on Salisbury Plain."
     },
     {
-      "id": "WH-KE-002",
-      "label": "Henry II Ascends English Throne",
-      "year": 1154,
-      "fact": "First Plantagenet king of England established common law reforms across his realm."
+      "id": "AA-WW-004-2",
+      "label": "Statue of Zeus at Olympia Sculpted",
+      "year": -435,
+      "fact": "Phidias created the giant ivory-and-gold statue inside the Temple of Zeus."
     },
     {
-      "id": "WH-WL-006",
-      "label": "Genghis Khan Unites Mongol Tribes",
-      "year": 1206,
-      "fact": "Temüjin took the title Genghis Khan and forged the contiguous Mongol Empire."
+      "id": "AA-CH-004",
+      "label": "Florence Cathedral Dome Completed",
+      "year": 1436,
+      "fact": "Filippo Brunelleschi engineered the brick dome of Santa Maria del Fiore."
     },
     {
-      "id": "WH-ED-008",
-      "label": "Sir Francis Drake Circumnavigates World",
-      "year": 1580,
-      "fact": "English captain returned aboard Golden Hind after sailing around the globe."
+      "id": "AA-MU-006",
+      "label": "Smithsonian Institution Established",
+      "year": 1846,
+      "fact": "U.S. Congress established the museum and research complex in Washington D.C.."
     },
     {
-      "id": "WH-PM-001",
-      "label": "Robert Walpole Becomes First British PM",
-      "year": 1721,
-      "fact": "Widely regarded as Great Britain's first de facto prime minister."
+      "id": "AA-SK-011",
+      "label": "Flatiron Triangular Tower Rises",
+      "year": 1902,
+      "fact": "Early steel-skeleton skyscraper stood out for its narrow wedge-shaped footprint."
     },
     {
-      "id": "WH-ED-011",
-      "label": "James Cook Charts South Pacific Lands",
-      "year": 1770,
-      "fact": "British navigator charted eastern Australia's coast aboard HMS Endeavour in 1770."
+      "id": "AA-CU-011",
+      "label": "Duke University Established in Durham",
+      "year": 1924,
+      "fact": "Trinity College was renamed and expanded through the Duke Endowment."
     },
     {
-      "id": "WH-FS-003",
-      "label": "Patrick Henry Give Me Liberty Speech",
-      "year": 1775,
-      "fact": "Urged Virginia delegates to mobilize militia forces against British rule."
+      "id": "AA-FP-010",
+      "label": "Frida Kahlo Paints The Two Fridas",
+      "year": 1939,
+      "fact": "Mexican artist completed her double self-portrait exploring identity and heritage."
     },
     {
-      "id": "WH-CI-010",
-      "label": "Argentina Declares Independence from Spain",
-      "year": 1816,
-      "fact": "Congress of Tucumán formally declared the independence of the United Provinces of the Río de la Plata."
+      "id": "AA-SK-005-2",
+      "label": "Seagram Building Completed in New York",
+      "year": 1958,
+      "fact": "Mies van der Rohe and Philip Johnson designed the bronze-and-glass Park Avenue tower."
     },
     {
-      "id": "WH-MW-012",
-      "label": "AK-47 Assault Rifle Adopted by Soviet Army",
-      "year": 1949,
-      "fact": "Mikhail Kalashnikov's rugged select-fire rifle became the world's most widespread firearm."
+      "id": "AA-FB-011-2",
+      "label": "Burj Khalifa Opens in Dubai",
+      "year": 2010,
+      "fact": "Tower in Dubai opened in January 2010 as the world's tallest building."
     }
   ]
 }

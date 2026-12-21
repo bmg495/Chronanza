@@ -1922,6 +1922,68 @@
           "fact": "Mikhail Kalashnikov's rugged select-fire rifle became the world's most widespread firearm."
         }
       ]
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "puzzleNumber": 33,
+      "id": "2026-12-21-art-&-architecture",
+      "theme": "Art & Architecture",
+      "events": [
+        {
+          "id": "AA-LM-001",
+          "label": "Stonehenge Monument Erected in England",
+          "year": -2500,
+          "fact": "Prehistoric megalithic stone circle was erected on Salisbury Plain."
+        },
+        {
+          "id": "AA-WW-004-2",
+          "label": "Statue of Zeus at Olympia Sculpted",
+          "year": -435,
+          "fact": "Phidias created the giant ivory-and-gold statue inside the Temple of Zeus."
+        },
+        {
+          "id": "AA-CH-004",
+          "label": "Florence Cathedral Dome Completed",
+          "year": 1436,
+          "fact": "Filippo Brunelleschi engineered the brick dome of Santa Maria del Fiore."
+        },
+        {
+          "id": "AA-MU-006",
+          "label": "Smithsonian Institution Established",
+          "year": 1846,
+          "fact": "U.S. Congress established the museum and research complex in Washington D.C.."
+        },
+        {
+          "id": "AA-SK-011",
+          "label": "Flatiron Triangular Tower Rises",
+          "year": 1902,
+          "fact": "Early steel-skeleton skyscraper stood out for its narrow wedge-shaped footprint."
+        },
+        {
+          "id": "AA-CU-011",
+          "label": "Duke University Established in Durham",
+          "year": 1924,
+          "fact": "Trinity College was renamed and expanded through the Duke Endowment."
+        },
+        {
+          "id": "AA-FP-010",
+          "label": "Frida Kahlo Paints The Two Fridas",
+          "year": 1939,
+          "fact": "Mexican artist completed her double self-portrait exploring identity and heritage."
+        },
+        {
+          "id": "AA-SK-005-2",
+          "label": "Seagram Building Completed in New York",
+          "year": 1958,
+          "fact": "Mies van der Rohe and Philip Johnson designed the bronze-and-glass Park Avenue tower."
+        },
+        {
+          "id": "AA-FB-011-2",
+          "label": "Burj Khalifa Opens in Dubai",
+          "year": 2010,
+          "fact": "Tower in Dubai opened in January 2010 as the world's tallest building."
+        }
+      ]
     }
   }
 }
