@@ -2,7 +2,7 @@
 # CHRONANZA | DAILY PUZZLE GENERATOR
 ########################################
 # Script:       generate_daily.py
-# Version:      1.0.1
+# Version:      1.1.0
 # Description:  Generates a shared daily puzzle with topic rotation and a 90-day fact cooldown.
 # Author:       Chronanza Development Team
 # Maintainer:   Chronanza Development Team
@@ -10,6 +10,7 @@
 # Copyright:    Copyright (c) 2026 Chronanza. All rights reserved.
 #
 # Revision History:
+# 1.1.0 | 2026-12-20 | Apply the 90-day cooldown across IDs sharing a tile name and year.
 # 1.0.1 | 2026-11-20 | Standardized documentation, section structure, and naming presentation.
 #
 ########################################
@@ -75,9 +76,15 @@ def build(day, catalog, archive):
         return archive['days'][key], False
     if archive['days'] and key < max(archive['days']):
         raise ValueError('Cannot generate a new past date; previous archive entries must remain immutable')
+    # Legacy IDs can refer to the same event across multiple topics.
+    def event_key(f):
+        return ' '.join(f['label'].casefold().split()), f['year']
+
+    recent = {event_key(f) for f in catalog['facts']
+              if any((day - date.fromisoformat(d)).days < 90 for d in f['usageHistory'])}
     by_topic = defaultdict(list)
     for fact in catalog['facts']:
-        if any((day - date.fromisoformat(d)).days < 90 for d in fact['usageHistory']):
+        if event_key(fact) in recent:
             continue
         by_topic[fact['topic']].append(fact)
     topics = sorted(set(f['topic'] for f in catalog['facts']))

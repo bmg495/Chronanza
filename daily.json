@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-19",
-  "puzzleNumber": 31,
-  "id": "2026-12-19-food",
-  "theme": "Food",
+  "date": "2026-12-20",
+  "puzzleNumber": 32,
+  "id": "2026-12-20-world-history",
+  "theme": "World History",
   "events": [
     {
-      "id": "FD-SN-002",
-      "label": "Cracker Jack Debuts",
-      "year": 1896,
-      "fact": "Molasses-coated popcorn and peanuts snack introduced at the World's Columbian Exposition."
+      "id": "WH-WL-002",
+      "label": "Alexander the Great Becomes King",
+      "year": -336,
+      "fact": "Succeeded Philip II of Macedon and built an empire stretching from Greece to India."
     },
     {
-      "id": "FD-CD-003",
-      "label": "Baby Ruth Candy Bar Introduced",
-      "year": 1921,
-      "fact": "Curtiss Candy Company introduced the peanut, caramel, and chocolate bar."
+      "id": "WH-KE-002",
+      "label": "Henry II Ascends English Throne",
+      "year": 1154,
+      "fact": "First Plantagenet king of England established common law reforms across his realm."
     },
     {
-      "id": "FD-SN-004",
-      "label": "Fritos Corn Chips Introduced",
-      "year": 1932,
-      "fact": "Elmer Doolin launched corn chips in San Antonio, Texas."
+      "id": "WH-WL-006",
+      "label": "Genghis Khan Unites Mongol Tribes",
+      "year": 1206,
+      "fact": "Temüjin took the title Genghis Khan and forged the contiguous Mongol Empire."
     },
     {
-      "id": "FD-SN-005",
-      "label": "Cheetos Introduced",
-      "year": 1948,
-      "fact": "Frito-Lay introduced cheese-flavored puffed corn snacks."
+      "id": "WH-ED-008",
+      "label": "Sir Francis Drake Circumnavigates World",
+      "year": 1580,
+      "fact": "English captain returned aboard Golden Hind after sailing around the globe."
     },
     {
-      "id": "FD-FF-003",
-      "label": "KFC Original Franchise",
-      "year": 1952,
-      "fact": "Harland Sanders opened the first franchised Kentucky Fried Chicken in Utah."
+      "id": "WH-PM-001",
+      "label": "Robert Walpole Becomes First British PM",
+      "year": 1721,
+      "fact": "Widely regarded as Great Britain's first de facto prime minister."
     },
     {
-      "id": "FD-FF-004",
-      "label": "Burger King Founded",
-      "year": 1954,
-      "fact": "Established in Miami, Florida, introducing the Whopper in 1957."
+      "id": "WH-ED-011",
+      "label": "James Cook Charts South Pacific Lands",
+      "year": 1770,
+      "fact": "British navigator charted eastern Australia's coast aboard HMS Endeavour in 1770."
     },
     {
-      "id": "FD-SN-007",
-      "label": "Goldfish Crackers Debut",
-      "year": 1962,
-      "fact": "Pepperidge Farm introduced bite-sized fish-shaped crackers."
+      "id": "WH-FS-003",
+      "label": "Patrick Henry Give Me Liberty Speech",
+      "year": 1775,
+      "fact": "Urged Virginia delegates to mobilize militia forces against British rule."
     },
     {
-      "id": "FD-SN-008",
-      "label": "Doritos Introduced",
-      "year": 1964,
-      "fact": "Tortilla chip snack debuted at Disneyland before rolling out nationwide."
+      "id": "WH-CI-010",
+      "label": "Argentina Declares Independence from Spain",
+      "year": 1816,
+      "fact": "Congress of Tucumán formally declared the independence of the United Provinces of the Río de la Plata."
     },
     {
-      "id": "FD-CD-009",
-      "label": "Skittles Introduced in North America",
-      "year": 1979,
-      "fact": "Fruit-flavored chewy candies expanded to North America after UK debut."
+      "id": "WH-MW-012",
+      "label": "AK-47 Assault Rifle Adopted by Soviet Army",
+      "year": 1949,
+      "fact": "Mikhail Kalashnikov's rugged select-fire rifle became the world's most widespread firearm."
     }
   ]
 }

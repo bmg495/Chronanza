@@ -1860,6 +1860,68 @@
           "fact": "Fruit-flavored chewy candies expanded to North America after UK debut."
         }
       ]
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "puzzleNumber": 32,
+      "id": "2026-12-20-world-history",
+      "theme": "World History",
+      "events": [
+        {
+          "id": "WH-WL-002",
+          "label": "Alexander the Great Becomes King",
+          "year": -336,
+          "fact": "Succeeded Philip II of Macedon and built an empire stretching from Greece to India."
+        },
+        {
+          "id": "WH-KE-002",
+          "label": "Henry II Ascends English Throne",
+          "year": 1154,
+          "fact": "First Plantagenet king of England established common law reforms across his realm."
+        },
+        {
+          "id": "WH-WL-006",
+          "label": "Genghis Khan Unites Mongol Tribes",
+          "year": 1206,
+          "fact": "Temüjin took the title Genghis Khan and forged the contiguous Mongol Empire."
+        },
+        {
+          "id": "WH-ED-008",
+          "label": "Sir Francis Drake Circumnavigates World",
+          "year": 1580,
+          "fact": "English captain returned aboard Golden Hind after sailing around the globe."
+        },
+        {
+          "id": "WH-PM-001",
+          "label": "Robert Walpole Becomes First British PM",
+          "year": 1721,
+          "fact": "Widely regarded as Great Britain's first de facto prime minister."
+        },
+        {
+          "id": "WH-ED-011",
+          "label": "James Cook Charts South Pacific Lands",
+          "year": 1770,
+          "fact": "British navigator charted eastern Australia's coast aboard HMS Endeavour in 1770."
+        },
+        {
+          "id": "WH-FS-003",
+          "label": "Patrick Henry Give Me Liberty Speech",
+          "year": 1775,
+          "fact": "Urged Virginia delegates to mobilize militia forces against British rule."
+        },
+        {
+          "id": "WH-CI-010",
+          "label": "Argentina Declares Independence from Spain",
+          "year": 1816,
+          "fact": "Congress of Tucumán formally declared the independence of the United Provinces of the Río de la Plata."
+        },
+        {
+          "id": "WH-MW-012",
+          "label": "AK-47 Assault Rifle Adopted by Soviet Army",
+          "year": 1949,
+          "fact": "Mikhail Kalashnikov's rugged select-fire rifle became the world's most widespread firearm."
+        }
+      ]
     }
   }
 }
