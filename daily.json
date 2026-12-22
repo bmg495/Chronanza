@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-21",
-  "puzzleNumber": 33,
-  "id": "2026-12-21-art-&-architecture",
-  "theme": "Art & Architecture",
+  "date": "2026-12-22",
+  "puzzleNumber": 34,
+  "id": "2026-12-22-business-&-brands",
+  "theme": "Business & Brands",
   "events": [
     {
-      "id": "AA-LM-001",
-      "label": "Stonehenge Monument Erected in England",
-      "year": -2500,
-      "fact": "Prehistoric megalithic stone circle was erected on Salisbury Plain."
+      "id": "BB-MC-010",
+      "label": "East India Company Granted Royal Charter",
+      "year": 1600,
+      "fact": "Queen Elizabeth I chartered the English trading company in London."
     },
     {
-      "id": "AA-WW-004-2",
-      "label": "Statue of Zeus at Olympia Sculpted",
-      "year": -435,
-      "fact": "Phidias created the giant ivory-and-gold statue inside the Temple of Zeus."
+      "id": "BB-MC-033",
+      "label": "Nestlé Formed via Swiss Food Merger",
+      "year": 1905,
+      "fact": "Anglo-Swiss Condensed Milk Company merged with Henri Nestlé's firm in 1905."
     },
     {
-      "id": "AA-CH-004",
-      "label": "Florence Cathedral Dome Completed",
-      "year": 1436,
-      "fact": "Filippo Brunelleschi engineered the brick dome of Santa Maria del Fiore."
+      "id": "BB-FC-013",
+      "label": "Panic of 1907 Rocks Wall Street",
+      "year": 1907,
+      "fact": "New York trust company runs prompted J.P. Morgan to organize a bank rescue."
     },
     {
-      "id": "AA-MU-006",
-      "label": "Smithsonian Institution Established",
-      "year": 1846,
-      "fact": "U.S. Congress established the museum and research complex in Washington D.C.."
+      "id": "BB-CB-013",
+      "label": "Chevrolet Motor Car Company Founded",
+      "year": 1911,
+      "fact": "Louis Chevrolet and William Durant co-founded the automaker in Detroit."
     },
     {
-      "id": "AA-SK-011",
-      "label": "Flatiron Triangular Tower Rises",
-      "year": 1902,
-      "fact": "Early steel-skeleton skyscraper stood out for its narrow wedge-shaped footprint."
+      "id": "BB-MC-016",
+      "label": "Walmart Opens First Discount Store",
+      "year": 1962,
+      "fact": "Sam Walton opened the first Walmart store in Rogers Arkansas."
     },
     {
-      "id": "AA-CU-011",
-      "label": "Duke University Established in Durham",
-      "year": 1924,
-      "fact": "Trinity College was renamed and expanded through the Duke Endowment."
+      "id": "BB-FT-005",
+      "label": "Power Suits and Shoulder Pads Rise",
+      "year": 1983,
+      "fact": "Structured blazers and padded shoulders became staples of 1980s corporate fashion."
     },
     {
-      "id": "AA-FP-010",
-      "label": "Frida Kahlo Paints The Two Fridas",
-      "year": 1939,
-      "fact": "Mexican artist completed her double self-portrait exploring identity and heritage."
+      "id": "BB-SH-011",
+      "label": "Crocs Foam Clogs Debut at Boat Show",
+      "year": 2002,
+      "fact": "Lightweight resin clogs debuted at the Fort Lauderdale Boat Show."
     },
     {
-      "id": "AA-SK-005-2",
-      "label": "Seagram Building Completed in New York",
-      "year": 1958,
-      "fact": "Mies van der Rohe and Philip Johnson designed the bronze-and-glass Park Avenue tower."
+      "id": "BB-CB-021",
+      "label": "BYD Enters Automobile Manufacturing",
+      "year": 2003,
+      "fact": "Battery maker BYD acquired Qinchuan Automobile to begin building cars in China."
     },
     {
-      "id": "AA-FB-011-2",
-      "label": "Burj Khalifa Opens in Dubai",
-      "year": 2010,
-      "fact": "Tower in Dubai opened in January 2010 as the world's tallest building."
+      "id": "BB-FC-020",
+      "label": "European Sovereign Debt Crisis Peaks",
+      "year": 2011,
+      "fact": "Heavy public debt burdens in Greece and southern Europe shook the eurozone."
     }
   ]
 }
