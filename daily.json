@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-22",
-  "puzzleNumber": 34,
-  "id": "2026-12-22-business-&-brands",
-  "theme": "Business & Brands",
+  "date": "2026-12-23",
+  "puzzleNumber": 35,
+  "id": "2026-12-23-crime-&-law",
+  "theme": "Crime & Law",
   "events": [
     {
-      "id": "BB-MC-010",
-      "label": "East India Company Granted Royal Charter",
-      "year": 1600,
-      "fact": "Queen Elizabeth I chartered the English trading company in London."
+      "id": "CL-AS-012",
+      "label": "Jean-Paul Marat Assassinated in Bath",
+      "year": 1793,
+      "fact": "French Revolutionary journalist was fatally stabbed by Charlotte Corday in Paris."
     },
     {
-      "id": "BB-MC-033",
-      "label": "Nestlé Formed via Swiss Food Merger",
-      "year": 1905,
-      "fact": "Anglo-Swiss Condensed Milk Company merged with Henri Nestlé's firm in 1905."
+      "id": "CL-CC-010",
+      "label": "McCulloch v. Maryland Decided",
+      "year": 1819,
+      "fact": "Supreme Court affirmed federal implied powers and barred states from taxing federal institutions."
     },
     {
-      "id": "BB-FC-013",
-      "label": "Panic of 1907 Rocks Wall Street",
-      "year": 1907,
-      "fact": "New York trust company runs prompted J.P. Morgan to organize a bank rescue."
+      "id": "CL-CC-012",
+      "label": "Amistad Supreme Court Ruling",
+      "year": 1841,
+      "fact": "Supreme Court ruled captive Africans aboard La Amistad were free individuals."
     },
     {
-      "id": "BB-CB-013",
-      "label": "Chevrolet Motor Car Company Founded",
-      "year": 1911,
-      "fact": "Louis Chevrolet and William Durant co-founded the automaker in Detroit."
+      "id": "CL-PS-001",
+      "label": "Dreyfus Affair Rocks France",
+      "year": 1894,
+      "fact": "Wrongful treason conviction of French artillery officer Alfred Dreyfus divided France."
     },
     {
-      "id": "BB-MC-016",
-      "label": "Walmart Opens First Discount Store",
-      "year": 1962,
-      "fact": "Sam Walton opened the first Walmart store in Rogers Arkansas."
+      "id": "CL-CC-003",
+      "label": "Plessy v. Ferguson",
+      "year": 1896,
+      "fact": "Upheld \"separate but equal\" racial segregation laws."
     },
     {
-      "id": "BB-FT-005",
-      "label": "Power Suits and Shoulder Pads Rise",
-      "year": 1983,
-      "fact": "Structured blazers and padded shoulders became staples of 1980s corporate fashion."
+      "id": "CL-AS-021",
+      "label": "Yitzhak Rabin Assassinated in Tel Aviv",
+      "year": 1995,
+      "fact": "Israeli prime minister was fatally shot following a peace rally in Tel Aviv."
     },
     {
-      "id": "BB-SH-011",
-      "label": "Crocs Foam Clogs Debut at Boat Show",
-      "year": 2002,
-      "fact": "Lightweight resin clogs debuted at the Fort Lauderdale Boat Show."
+      "id": "CL-FH-015",
+      "label": "Securitas Depot Cash Robbery in Kent",
+      "year": 2006,
+      "fact": "Gang disguised as police stole £53 million in banknotes in Tonbridge England."
     },
     {
-      "id": "BB-CB-021",
-      "label": "BYD Enters Automobile Manufacturing",
-      "year": 2003,
-      "fact": "Battery maker BYD acquired Qinchuan Automobile to begin building cars in China."
+      "id": "CL-FH-017",
+      "label": "Stockholm Västberga Helicopter Robbery",
+      "year": 2009,
+      "fact": "Thieves used a stolen helicopter to land on a cash depot roof in Sweden."
     },
     {
-      "id": "BB-FC-020",
-      "label": "European Sovereign Debt Crisis Peaks",
-      "year": 2011,
-      "fact": "Heavy public debt burdens in Greece and southern Europe shook the eurozone."
+      "id": "CL-FH-021",
+      "label": "Louvre Apollo Gallery Jewel Heist",
+      "year": 2025,
+      "fact": "Thieves targeted French crown jewels in a brazen daytime raid in Paris."
     }
   ]
 }

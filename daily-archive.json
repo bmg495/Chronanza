@@ -2046,6 +2046,68 @@
           "fact": "Heavy public debt burdens in Greece and southern Europe shook the eurozone."
         }
       ]
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "puzzleNumber": 35,
+      "id": "2026-12-23-crime-&-law",
+      "theme": "Crime & Law",
+      "events": [
+        {
+          "id": "CL-AS-012",
+          "label": "Jean-Paul Marat Assassinated in Bath",
+          "year": 1793,
+          "fact": "French Revolutionary journalist was fatally stabbed by Charlotte Corday in Paris."
+        },
+        {
+          "id": "CL-CC-010",
+          "label": "McCulloch v. Maryland Decided",
+          "year": 1819,
+          "fact": "Supreme Court affirmed federal implied powers and barred states from taxing federal institutions."
+        },
+        {
+          "id": "CL-CC-012",
+          "label": "Amistad Supreme Court Ruling",
+          "year": 1841,
+          "fact": "Supreme Court ruled captive Africans aboard La Amistad were free individuals."
+        },
+        {
+          "id": "CL-PS-001",
+          "label": "Dreyfus Affair Rocks France",
+          "year": 1894,
+          "fact": "Wrongful treason conviction of French artillery officer Alfred Dreyfus divided France."
+        },
+        {
+          "id": "CL-CC-003",
+          "label": "Plessy v. Ferguson",
+          "year": 1896,
+          "fact": "Upheld \"separate but equal\" racial segregation laws."
+        },
+        {
+          "id": "CL-AS-021",
+          "label": "Yitzhak Rabin Assassinated in Tel Aviv",
+          "year": 1995,
+          "fact": "Israeli prime minister was fatally shot following a peace rally in Tel Aviv."
+        },
+        {
+          "id": "CL-FH-015",
+          "label": "Securitas Depot Cash Robbery in Kent",
+          "year": 2006,
+          "fact": "Gang disguised as police stole £53 million in banknotes in Tonbridge England."
+        },
+        {
+          "id": "CL-FH-017",
+          "label": "Stockholm Västberga Helicopter Robbery",
+          "year": 2009,
+          "fact": "Thieves used a stolen helicopter to land on a cash depot roof in Sweden."
+        },
+        {
+          "id": "CL-FH-021",
+          "label": "Louvre Apollo Gallery Jewel Heist",
+          "year": 2025,
+          "fact": "Thieves targeted French crown jewels in a brazen daytime raid in Paris."
+        }
+      ]
     }
   }
 }
