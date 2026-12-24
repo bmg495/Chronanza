@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-23",
-  "puzzleNumber": 35,
-  "id": "2026-12-23-crime-&-law",
-  "theme": "Crime & Law",
+  "date": "2026-12-24",
+  "puzzleNumber": 36,
+  "id": "2026-12-24-food",
+  "theme": "Food",
   "events": [
     {
-      "id": "CL-AS-012",
-      "label": "Jean-Paul Marat Assassinated in Bath",
-      "year": 1793,
-      "fact": "French Revolutionary journalist was fatally stabbed by Charlotte Corday in Paris."
+      "id": "FD-LQ-003",
+      "label": "Johnnie Walker Grocery and Whisky Begins",
+      "year": 1820,
+      "fact": "John Walker began selling blended Scotch whisky from his shop in Kilmarnock Scotland."
     },
     {
-      "id": "CL-CC-010",
-      "label": "McCulloch v. Maryland Decided",
-      "year": 1819,
-      "fact": "Supreme Court affirmed federal implied powers and barred states from taxing federal institutions."
+      "id": "FD-LQ-004",
+      "label": "Bacardi Rum Distillery Founded in Cuba",
+      "year": 1862,
+      "fact": "Facundo Bacardí Massó established his charcoal-filtered white rum distillery in Santiago de Cuba."
     },
     {
-      "id": "CL-CC-012",
-      "label": "Amistad Supreme Court Ruling",
-      "year": 1841,
-      "fact": "Supreme Court ruled captive Africans aboard La Amistad were free individuals."
+      "id": "FD-DR-002",
+      "label": "Dr Pepper First Served in Waco",
+      "year": 1885,
+      "fact": "Charles Alderton formulated the 23-flavor carbonated soft drink in Waco Texas."
     },
     {
-      "id": "CL-PS-001",
-      "label": "Dreyfus Affair Rocks France",
-      "year": 1894,
-      "fact": "Wrongful treason conviction of French artillery officer Alfred Dreyfus divided France."
+      "id": "FD-CD-013",
+      "label": "Butterfinger Candy Bar Introduced",
+      "year": 1923,
+      "fact": "Curtiss Candy Company launched the crisp peanut-butter-core chocolate bar in Chicago."
     },
     {
-      "id": "CL-CC-003",
-      "label": "Plessy v. Ferguson",
-      "year": 1896,
-      "fact": "Upheld \"separate but equal\" racial segregation laws."
+      "id": "FD-SN-014",
+      "label": "Lay's Potato Chips Brand Launched",
+      "year": 1932,
+      "fact": "Herman Lay began distributing potato chips in the southern United States."
     },
     {
-      "id": "CL-AS-021",
-      "label": "Yitzhak Rabin Assassinated in Tel Aviv",
-      "year": 1995,
-      "fact": "Israeli prime minister was fatally shot following a peace rally in Tel Aviv."
+      "id": "FD-CD-019",
+      "label": "Twix Caramel Cookie Bars Debut",
+      "year": 1967,
+      "fact": "Mars introduced twin shortbread biscuit fingers topped with caramel and milk chocolate."
     },
     {
-      "id": "CL-FH-015",
-      "label": "Securitas Depot Cash Robbery in Kent",
-      "year": 2006,
-      "fact": "Gang disguised as police stole £53 million in banknotes in Tonbridge England."
+      "id": "FD-FF-011",
+      "label": "Popeyes Chicken Founded in New Orleans",
+      "year": 1972,
+      "fact": "Al Copeland opened Chicken on the Run in Louisiana later renamed Popeyes."
     },
     {
-      "id": "CL-FH-017",
-      "label": "Stockholm Västberga Helicopter Robbery",
-      "year": 2009,
-      "fact": "Thieves used a stolen helicopter to land on a cash depot roof in Sweden."
+      "id": "FD-FR-009",
+      "label": "Noma Opens in Copenhagen",
+      "year": 2003,
+      "fact": "René Redzepi and Claus Meyer opened the restaurant that defined New Nordic cuisine."
     },
     {
-      "id": "CL-FH-021",
-      "label": "Louvre Apollo Gallery Jewel Heist",
-      "year": 2025,
-      "fact": "Thieves targeted French crown jewels in a brazen daytime raid in Paris."
+      "id": "FD-LQ-012",
+      "label": "White Claw Hard Seltzer Launches",
+      "year": 2016,
+      "fact": "Mark Anthony Brands launched the spiked sparkling water that sparked a hard seltzer boom."
     }
   ]
 }

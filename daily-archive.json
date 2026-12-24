@@ -2108,6 +2108,68 @@
           "fact": "Thieves targeted French crown jewels in a brazen daytime raid in Paris."
         }
       ]
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "puzzleNumber": 36,
+      "id": "2026-12-24-food",
+      "theme": "Food",
+      "events": [
+        {
+          "id": "FD-LQ-003",
+          "label": "Johnnie Walker Grocery and Whisky Begins",
+          "year": 1820,
+          "fact": "John Walker began selling blended Scotch whisky from his shop in Kilmarnock Scotland."
+        },
+        {
+          "id": "FD-LQ-004",
+          "label": "Bacardi Rum Distillery Founded in Cuba",
+          "year": 1862,
+          "fact": "Facundo Bacardí Massó established his charcoal-filtered white rum distillery in Santiago de Cuba."
+        },
+        {
+          "id": "FD-DR-002",
+          "label": "Dr Pepper First Served in Waco",
+          "year": 1885,
+          "fact": "Charles Alderton formulated the 23-flavor carbonated soft drink in Waco Texas."
+        },
+        {
+          "id": "FD-CD-013",
+          "label": "Butterfinger Candy Bar Introduced",
+          "year": 1923,
+          "fact": "Curtiss Candy Company launched the crisp peanut-butter-core chocolate bar in Chicago."
+        },
+        {
+          "id": "FD-SN-014",
+          "label": "Lay's Potato Chips Brand Launched",
+          "year": 1932,
+          "fact": "Herman Lay began distributing potato chips in the southern United States."
+        },
+        {
+          "id": "FD-CD-019",
+          "label": "Twix Caramel Cookie Bars Debut",
+          "year": 1967,
+          "fact": "Mars introduced twin shortbread biscuit fingers topped with caramel and milk chocolate."
+        },
+        {
+          "id": "FD-FF-011",
+          "label": "Popeyes Chicken Founded in New Orleans",
+          "year": 1972,
+          "fact": "Al Copeland opened Chicken on the Run in Louisiana later renamed Popeyes."
+        },
+        {
+          "id": "FD-FR-009",
+          "label": "Noma Opens in Copenhagen",
+          "year": 2003,
+          "fact": "René Redzepi and Claus Meyer opened the restaurant that defined New Nordic cuisine."
+        },
+        {
+          "id": "FD-LQ-012",
+          "label": "White Claw Hard Seltzer Launches",
+          "year": 2016,
+          "fact": "Mark Anthony Brands launched the spiked sparkling water that sparked a hard seltzer boom."
+        }
+      ]
     }
   }
 }
