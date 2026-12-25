@@ -2170,6 +2170,68 @@
           "fact": "Mark Anthony Brands launched the spiked sparkling water that sparked a hard seltzer boom."
         }
       ]
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "puzzleNumber": 37,
+      "id": "2026-12-25-literature",
+      "theme": "Literature",
+      "events": [
+        {
+          "id": "LI-NM-014",
+          "label": "Scientific American Magazine Founded",
+          "year": 1845,
+          "fact": "Rufus Porter founded Scientific American in New York in August 1845."
+        },
+        {
+          "id": "LI-NM-005",
+          "label": "Time Magazine First Issue Published",
+          "year": 1923,
+          "fact": "Briton Hadden and Henry Luce launched the weekly news magazine in New York."
+        },
+        {
+          "id": "LI-CS-013",
+          "label": "Blondie Comic Strip Debuts in Newspapers",
+          "year": 1930,
+          "fact": "Chic Young debuted the comic strip centered on Blondie Boopadoop and Dagwood."
+        },
+        {
+          "id": "LI-FB-017",
+          "label": "Brave New World Published",
+          "year": 1932,
+          "fact": "Aldous Huxley published his dystopian novel depicting a technologically conditioned future society."
+        },
+        {
+          "id": "LI-SA-003",
+          "label": "The Old Man and the Sea Published",
+          "year": 1952,
+          "fact": "Ernest Hemingway published his novella about an aging Cuban fisherman's marlin battle."
+        },
+        {
+          "id": "LI-CBK-005",
+          "label": "Fantastic Four No. 1 Debuts",
+          "year": 1961,
+          "fact": "Stan Lee and Jack Kirby launched Marvel's superhero family team in November 1961."
+        },
+        {
+          "id": "LI-SA-001",
+          "label": "The Shining Novel by Stephen King",
+          "year": 1977,
+          "fact": "Stephen King published his haunted hotel horror novel set at the Overlook Hotel."
+        },
+        {
+          "id": "LI-CS-018",
+          "label": "The Boondocks Comic Strip Debuts",
+          "year": 1999,
+          "fact": "Aaron McGruder debuted his political and cultural comic strip in April 1999."
+        },
+        {
+          "id": "LI-FB-027",
+          "label": "White Teeth Novel by Zadie Smith Published",
+          "year": 2000,
+          "fact": "Zadie Smith published her acclaimed debut novel set in London in 2000."
+        }
+      ]
     }
   }
 }
