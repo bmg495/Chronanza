@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-25",
-  "puzzleNumber": 37,
-  "id": "2026-12-25-literature",
-  "theme": "Literature",
+  "date": "2026-12-26",
+  "puzzleNumber": 38,
+  "id": "2026-12-26-movies",
+  "theme": "Movies",
   "events": [
     {
-      "id": "LI-NM-014",
-      "label": "Scientific American Magazine Founded",
-      "year": 1845,
-      "fact": "Rufus Porter founded Scientific American in New York in August 1845."
+      "id": "MO-DM-004",
+      "label": "The Jungle Book Released in Theaters",
+      "year": 1967,
+      "fact": "Final animated feature supervised by Walt Disney before his death."
     },
     {
-      "id": "LI-NM-005",
-      "label": "Time Magazine First Issue Published",
-      "year": 1923,
-      "fact": "Briton Hadden and Henry Luce launched the weekly news magazine in New York."
+      "id": "MO-DF-011",
+      "label": "Jaws Released by Steven Spielberg",
+      "year": 1975,
+      "fact": "Summer blockbuster directed by Steven Spielberg helped shape modern event cinema."
     },
     {
-      "id": "LI-CS-013",
-      "label": "Blondie Comic Strip Debuts in Newspapers",
-      "year": 1930,
-      "fact": "Chic Young debuted the comic strip centered on Blondie Boopadoop and Dagwood."
+      "id": "MO-SW-012-2",
+      "label": "Return of the Jedi Released",
+      "year": 1983,
+      "fact": "Third original Star Wars film concluded the original trilogy in 1983."
     },
     {
-      "id": "LI-FB-017",
-      "label": "Brave New World Published",
-      "year": 1932,
-      "fact": "Aldous Huxley published his dystopian novel depicting a technologically conditioned future society."
+      "id": "MO-CC-012",
+      "label": "The Goonies Released in Theaters",
+      "year": 1985,
+      "fact": "Adventure comedy written by Steven Spielberg followed kids hunting pirate treasure."
     },
     {
-      "id": "LI-SA-003",
-      "label": "The Old Man and the Sea Published",
-      "year": 1952,
-      "fact": "Ernest Hemingway published his novella about an aging Cuban fisherman's marlin battle."
+      "id": "MO-CC-003",
+      "label": "The Princess Bride Released",
+      "year": 1987,
+      "fact": "Fairy-tale adventure comedy grew from modest box office into a beloved classic."
     },
     {
-      "id": "LI-CBK-005",
-      "label": "Fantastic Four No. 1 Debuts",
-      "year": 1961,
-      "fact": "Stan Lee and Jack Kirby launched Marvel's superhero family team in November 1961."
+      "id": "MO-CM-012",
+      "label": "Die Hard Action Film Released",
+      "year": 1988,
+      "fact": "Action thriller set during a Christmas Eve party became a holiday debate staple."
     },
     {
-      "id": "LI-SA-001",
-      "label": "The Shining Novel by Stephen King",
-      "year": 1977,
-      "fact": "Stephen King published his haunted hotel horror novel set at the Overlook Hotel."
+      "id": "MO-MM-005",
+      "label": "The Departed Released in Theaters",
+      "year": 2006,
+      "fact": "Boston crime thriller followed an undercover cop and a mole in the police."
     },
     {
-      "id": "LI-CS-018",
-      "label": "The Boondocks Comic Strip Debuts",
-      "year": 1999,
-      "fact": "Aaron McGruder debuted his political and cultural comic strip in April 1999."
+      "id": "MO-DC-005",
+      "label": "Man of Steel Released in Theaters",
+      "year": 2013,
+      "fact": "Zack Snyder film launched the DC Extended Universe with Henry Cavill."
     },
     {
-      "id": "LI-FB-027",
-      "label": "White Teeth Novel by Zadie Smith Published",
-      "year": 2000,
-      "fact": "Zadie Smith published her acclaimed debut novel set in London in 2000."
+      "id": "MO-OW-016",
+      "label": "Everything Everywhere All at Once Wins",
+      "year": 2023,
+      "fact": "Sci-fi adventure drama won Best Picture at the 2023 Academy Awards."
     }
   ]
 }

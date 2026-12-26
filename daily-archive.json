@@ -2232,6 +2232,68 @@
           "fact": "Zadie Smith published her acclaimed debut novel set in London in 2000."
         }
       ]
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "puzzleNumber": 38,
+      "id": "2026-12-26-movies",
+      "theme": "Movies",
+      "events": [
+        {
+          "id": "MO-DM-004",
+          "label": "The Jungle Book Released in Theaters",
+          "year": 1967,
+          "fact": "Final animated feature supervised by Walt Disney before his death."
+        },
+        {
+          "id": "MO-DF-011",
+          "label": "Jaws Released by Steven Spielberg",
+          "year": 1975,
+          "fact": "Summer blockbuster directed by Steven Spielberg helped shape modern event cinema."
+        },
+        {
+          "id": "MO-SW-012-2",
+          "label": "Return of the Jedi Released",
+          "year": 1983,
+          "fact": "Third original Star Wars film concluded the original trilogy in 1983."
+        },
+        {
+          "id": "MO-CC-012",
+          "label": "The Goonies Released in Theaters",
+          "year": 1985,
+          "fact": "Adventure comedy written by Steven Spielberg followed kids hunting pirate treasure."
+        },
+        {
+          "id": "MO-CC-003",
+          "label": "The Princess Bride Released",
+          "year": 1987,
+          "fact": "Fairy-tale adventure comedy grew from modest box office into a beloved classic."
+        },
+        {
+          "id": "MO-CM-012",
+          "label": "Die Hard Action Film Released",
+          "year": 1988,
+          "fact": "Action thriller set during a Christmas Eve party became a holiday debate staple."
+        },
+        {
+          "id": "MO-MM-005",
+          "label": "The Departed Released in Theaters",
+          "year": 2006,
+          "fact": "Boston crime thriller followed an undercover cop and a mole in the police."
+        },
+        {
+          "id": "MO-DC-005",
+          "label": "Man of Steel Released in Theaters",
+          "year": 2013,
+          "fact": "Zack Snyder film launched the DC Extended Universe with Henry Cavill."
+        },
+        {
+          "id": "MO-OW-016",
+          "label": "Everything Everywhere All at Once Wins",
+          "year": 2023,
+          "fact": "Sci-fi adventure drama won Best Picture at the 2023 Academy Awards."
+        }
+      ]
     }
   }
 }
